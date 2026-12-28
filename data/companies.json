@@ -1,0 +1,6182 @@
+[
+  {
+    "id": 1,
+    "name": "Chandika Textiles Private Limited",
+    "cin": "U63241UP2023PTC100000",
+    "state": "Uttar Pradesh",
+    "status": "Strike Off",
+    "incorporationDate": "2023-07-22",
+    "oldNames": [],
+    "paidUpCapitalInr": 14200000
+  },
+  {
+    "id": 2,
+    "name": "Bluepeak Infra India Limited",
+    "cin": "U26441RJ1988PLC100137",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1988-03-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 1500000
+  },
+  {
+    "id": 3,
+    "name": "Kaveriya Trading India Private Limited",
+    "cin": "U63583TN2003PTC100274",
+    "state": "Tamil Nadu",
+    "status": "Strike Off",
+    "incorporationDate": "2003-11-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 10200000
+  },
+  {
+    "id": 4,
+    "name": "Quillon Agro India Private Limited",
+    "cin": "U91543WB1991PTC100411",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "1991-10-04",
+    "oldNames": [
+      "Everline Foods Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 47400000
+  },
+  {
+    "id": 5,
+    "name": "Parvatiya Trading Private Limited",
+    "cin": "U77625KA1992PTC100548",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "1992-08-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 46700000
+  },
+  {
+    "id": 6,
+    "name": "Manthan Logistics Private Limited",
+    "cin": "U16488TG1997PTC100685",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "1997-10-23",
+    "oldNames": [
+      "Harbourly Electricals Private Limited"
+    ],
+    "paidUpCapitalInr": 42900000
+  },
+  {
+    "id": 7,
+    "name": "Sahyadriya Healthcare Private Limited",
+    "cin": "U17981RJ2009PTC100822",
+    "state": "Rajasthan",
+    "status": "Amalgamated",
+    "incorporationDate": "2009-04-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 34000000
+  },
+  {
+    "id": 8,
+    "name": "Sahyadriya Logistics India Private Limited",
+    "cin": "U20696TG2013PTC100959",
+    "state": "Telangana",
+    "status": "Strike Off",
+    "incorporationDate": "2013-04-03",
+    "oldNames": [],
+    "paidUpCapitalInr": 41500000
+  },
+  {
+    "id": 9,
+    "name": "Bluepeak Trading Private Limited",
+    "cin": "U15116WB1993PTC101096",
+    "state": "West Bengal",
+    "status": "Amalgamated",
+    "incorporationDate": "1993-10-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 8300000
+  },
+  {
+    "id": 10,
+    "name": "Bluepeak Chemicals Private Limited",
+    "cin": "U61825MH1991PTC101233",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "1991-09-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 38800000
+  },
+  {
+    "id": 11,
+    "name": "Kaveriya Trading Private Limited",
+    "cin": "U34950MH2019PTC101370",
+    "state": "Maharashtra",
+    "status": "Strike Off",
+    "incorporationDate": "2019-05-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 8500000
+  },
+  {
+    "id": 12,
+    "name": "Bluepeak Software India Private Limited",
+    "cin": "U33447KL1989PTC101507",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "1989-04-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 44600000
+  },
+  {
+    "id": 13,
+    "name": "Zephyrus Logistics Private Limited",
+    "cin": "U43191KA2020PTC101644",
+    "state": "Karnataka",
+    "status": "Strike Off",
+    "incorporationDate": "2020-02-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 14600000
+  },
+  {
+    "id": 14,
+    "name": "Chandika Textiles India Private Limited",
+    "cin": "U39395MH1999PTC101781",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "1999-12-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 10700000
+  },
+  {
+    "id": 15,
+    "name": "Manthan Steels India Limited",
+    "cin": "U87474KA2021PLC101918",
+    "state": "Karnataka",
+    "status": "Under Liquidation",
+    "incorporationDate": "2021-12-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 33700000
+  },
+  {
+    "id": 16,
+    "name": "Yashodeep Agro Private Limited",
+    "cin": "U80156RJ2000PTC102055",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2000-10-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 4900000
+  },
+  {
+    "id": 17,
+    "name": "Kaveriya Chemicals Private Limited",
+    "cin": "U55876TG1990PTC102192",
+    "state": "Telangana",
+    "status": "Amalgamated",
+    "incorporationDate": "1990-05-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 12500000
+  },
+  {
+    "id": 18,
+    "name": "Yashodeep Chemicals Private Limited",
+    "cin": "U95885KL2008PTC102329",
+    "state": "Kerala",
+    "status": "Amalgamated",
+    "incorporationDate": "2008-12-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 42300000
+  },
+  {
+    "id": 19,
+    "name": "Nilgirica Foods Limited",
+    "cin": "U85618WB2013PLC102466",
+    "state": "West Bengal",
+    "status": "Amalgamated",
+    "incorporationDate": "2013-08-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 35700000
+  },
+  {
+    "id": 20,
+    "name": "Harbourly Agro India Private Limited",
+    "cin": "U53217MH1991PTC102603",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "1991-02-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 11400000
+  },
+  {
+    "id": 21,
+    "name": "Vasundhra Packaging Limited",
+    "cin": "U86586MH2014PLC102740",
+    "state": "Maharashtra",
+    "status": "Under Liquidation",
+    "incorporationDate": "2014-05-09",
+    "oldNames": [
+      "Udayan Healthcare Limited"
+    ],
+    "paidUpCapitalInr": 19400000
+  },
+  {
+    "id": 22,
+    "name": "Zephyrus Electricals Private Limited",
+    "cin": "U98362GJ2011PTC102877",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2011-11-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 47000000
+  },
+  {
+    "id": 23,
+    "name": "Falconry Healthcare India Private Limited",
+    "cin": "U53131KA2023PTC103014",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2023-02-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 29300000
+  },
+  {
+    "id": 24,
+    "name": "Harbourly Software India Private Limited",
+    "cin": "U34882MH2008PTC103151",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2008-01-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 33500000
+  },
+  {
+    "id": 25,
+    "name": "Everline Electricals India Private Limited",
+    "cin": "U29657RJ2015PTC103288",
+    "state": "Rajasthan",
+    "status": "Under Liquidation",
+    "incorporationDate": "2015-10-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 44200000
+  },
+  {
+    "id": 26,
+    "name": "Westbrooke Steels Limited",
+    "cin": "U21546KA2008PLC103425",
+    "state": "Karnataka",
+    "status": "Amalgamated",
+    "incorporationDate": "2008-10-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 1700000
+  },
+  {
+    "id": 27,
+    "name": "Girnar Infra (India) Limited",
+    "cin": "U75355DL2019PLC103562",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2019-04-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 34200000
+  },
+  {
+    "id": 28,
+    "name": "Rangoliya Trading Limited",
+    "cin": "U99973WB1988PLC103699",
+    "state": "West Bengal",
+    "status": "Under Liquidation",
+    "incorporationDate": "1988-10-25",
+    "oldNames": [
+      "Udayan Electricals Limited"
+    ],
+    "paidUpCapitalInr": 19600000
+  },
+  {
+    "id": 29,
+    "name": "Rangoliya Healthcare Private Limited",
+    "cin": "U45965TN1987PTC103836",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "1987-02-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 45600000
+  },
+  {
+    "id": 30,
+    "name": "Rangoliya Steels India Private Limited",
+    "cin": "U64631GJ2023PTC103973",
+    "state": "Gujarat",
+    "status": "Amalgamated",
+    "incorporationDate": "2023-03-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 22800000
+  },
+  {
+    "id": 31,
+    "name": "Manthan Logistics Private Limited",
+    "cin": "U41667KA1994PTC104110",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "1994-04-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 600000
+  },
+  {
+    "id": 32,
+    "name": "Tarangini Chemicals Limited",
+    "cin": "U78103KL2005PLC104247",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2005-07-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 41800000
+  },
+  {
+    "id": 33,
+    "name": "Udayan Healthcare Limited",
+    "cin": "U42279DL2015PLC104384",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2015-01-12",
+    "oldNames": [],
+    "paidUpCapitalInr": 27200000
+  },
+  {
+    "id": 34,
+    "name": "Udayan Infra Limited",
+    "cin": "U64183RJ1994PLC104521",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1994-04-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 7800000
+  },
+  {
+    "id": 35,
+    "name": "Kaveriya Foods Private Limited",
+    "cin": "U62755UP2012PTC104658",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2012-09-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 15000000
+  },
+  {
+    "id": 36,
+    "name": "Sahyadriya Foods Private Limited",
+    "cin": "U77214RJ2016PTC104795",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2016-11-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 11200000
+  },
+  {
+    "id": 37,
+    "name": "Falconry Software Private Limited",
+    "cin": "U43490MH1995PTC104932",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "1995-07-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 14600000
+  },
+  {
+    "id": 38,
+    "name": "Vasundhra Steels India Private Limited",
+    "cin": "U37014TN1989PTC105069",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "1989-04-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 37800000
+  },
+  {
+    "id": 39,
+    "name": "Lotusfield Textiles India Private Limited",
+    "cin": "U33655GJ1999PTC105206",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "1999-06-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 39700000
+  },
+  {
+    "id": 40,
+    "name": "Sahyadriya Trading Private Limited",
+    "cin": "U16099UP1985PTC105343",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1985-11-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 17800000
+  },
+  {
+    "id": 41,
+    "name": "Devgiri Packaging India Private Limited",
+    "cin": "U19841WB2015PTC105480",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2015-07-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 38200000
+  },
+  {
+    "id": 42,
+    "name": "Devgiri Chemicals Private Limited",
+    "cin": "U53599GJ2003PTC105617",
+    "state": "Gujarat",
+    "status": "Amalgamated",
+    "incorporationDate": "2003-04-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 3500000
+  },
+  {
+    "id": 43,
+    "name": "Zephyrus Healthcare India Private Limited",
+    "cin": "U24696KA2011PTC105754",
+    "state": "Karnataka",
+    "status": "Amalgamated",
+    "incorporationDate": "2011-06-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 19600000
+  },
+  {
+    "id": 44,
+    "name": "Lotusfield Chemicals Private Limited",
+    "cin": "U41292RJ1989PTC105891",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1989-12-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 48100000
+  },
+  {
+    "id": 45,
+    "name": "Nilgirica Textiles Limited",
+    "cin": "U13715WB2013PLC106028",
+    "state": "West Bengal",
+    "status": "Under Liquidation",
+    "incorporationDate": "2013-08-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 12000000
+  },
+  {
+    "id": 46,
+    "name": "Kaveriya Foods Private Limited",
+    "cin": "U93910KA2020PTC106165",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2020-09-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 7600000
+  },
+  {
+    "id": 47,
+    "name": "Indrayani Packaging (India) Private Limited",
+    "cin": "U89691DL2001PTC106302",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2001-11-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 45500000
+  },
+  {
+    "id": 48,
+    "name": "Orchidale Electricals India Limited",
+    "cin": "U35223KL2024PLC106439",
+    "state": "Kerala",
+    "status": "Amalgamated",
+    "incorporationDate": "2024-02-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 18400000
+  },
+  {
+    "id": 49,
+    "name": "Rangoliya Textiles India Private Limited",
+    "cin": "U86288KA2010PTC106576",
+    "state": "Karnataka",
+    "status": "Strike Off",
+    "incorporationDate": "2010-02-13",
+    "oldNames": [],
+    "paidUpCapitalInr": 4100000
+  },
+  {
+    "id": 50,
+    "name": "Orchidale Trading (India) Private Limited",
+    "cin": "U94768MH1999PTC106713",
+    "state": "Maharashtra",
+    "status": "Strike Off",
+    "incorporationDate": "1999-10-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 21800000
+  },
+  {
+    "id": 51,
+    "name": "Vasundhra Agro Private Limited",
+    "cin": "U74772KA2005PTC106850",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2005-12-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 18100000
+  },
+  {
+    "id": 52,
+    "name": "Vasundhra Agro India Limited",
+    "cin": "U32382KA2017PLC106987",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2017-01-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 33000000
+  },
+  {
+    "id": 53,
+    "name": "Indrayani Steels Limited",
+    "cin": "U80811WB2021PLC107124",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2021-06-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 15800000
+  },
+  {
+    "id": 54,
+    "name": "Udayan Textiles Private Limited",
+    "cin": "U84444MH1986PTC107261",
+    "state": "Maharashtra",
+    "status": "Strike Off",
+    "incorporationDate": "1986-07-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 41400000
+  },
+  {
+    "id": 55,
+    "name": "Indrayani Healthcare Private Limited",
+    "cin": "U76948MH1992PTC107398",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "1992-03-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 34200000
+  },
+  {
+    "id": 56,
+    "name": "Quillon Textiles India Private Limited",
+    "cin": "U45844DL2005PTC107535",
+    "state": "Delhi",
+    "status": "Under Liquidation",
+    "incorporationDate": "2005-04-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 18200000
+  },
+  {
+    "id": 57,
+    "name": "Rangoliya Trading India Private Limited",
+    "cin": "U49858GJ1988PTC107672",
+    "state": "Gujarat",
+    "status": "Strike Off",
+    "incorporationDate": "1988-05-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 31500000
+  },
+  {
+    "id": 58,
+    "name": "Bluepeak Textiles India Private Limited",
+    "cin": "U72573WB2013PTC107809",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2013-03-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 40000000
+  },
+  {
+    "id": 59,
+    "name": "Parvatiya Trading Private Limited",
+    "cin": "U42326GJ1987PTC107946",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "1987-11-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 42600000
+  },
+  {
+    "id": 60,
+    "name": "Manthan Trading Private Limited",
+    "cin": "U10977TN1991PTC108083",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "1991-10-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 26000000
+  },
+  {
+    "id": 61,
+    "name": "Harbourly Steels India Private Limited",
+    "cin": "U38445UP2012PTC108220",
+    "state": "Uttar Pradesh",
+    "status": "Amalgamated",
+    "incorporationDate": "2012-10-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 15800000
+  },
+  {
+    "id": 62,
+    "name": "Bluepeak Software Private Limited",
+    "cin": "U50097TN2012PTC108357",
+    "state": "Tamil Nadu",
+    "status": "Amalgamated",
+    "incorporationDate": "2012-05-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 16300000
+  },
+  {
+    "id": 63,
+    "name": "Bluepeak Electricals Private Limited",
+    "cin": "U78052DL2020PTC108494",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2020-03-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 18400000
+  },
+  {
+    "id": 64,
+    "name": "Nilgirica Agro India Limited",
+    "cin": "U62464DL2024PLC108631",
+    "state": "Delhi",
+    "status": "Strike Off",
+    "incorporationDate": "2024-10-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 23200000
+  },
+  {
+    "id": 65,
+    "name": "Nilgirica Healthcare India Limited",
+    "cin": "U57420DL2017PLC108768",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2017-08-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 23500000
+  },
+  {
+    "id": 66,
+    "name": "Aarohan Packaging India Limited",
+    "cin": "U84305KL1999PLC108905",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "1999-08-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 18500000
+  },
+  {
+    "id": 67,
+    "name": "Nilgirica Packaging Private Limited",
+    "cin": "U85803TG1991PTC109042",
+    "state": "Telangana",
+    "status": "Strike Off",
+    "incorporationDate": "1991-05-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 39200000
+  },
+  {
+    "id": 68,
+    "name": "Tarangini Infra Private Limited",
+    "cin": "U68991MH2022PTC109179",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2022-02-22",
+    "oldNames": [],
+    "paidUpCapitalInr": 4700000
+  },
+  {
+    "id": 69,
+    "name": "Vasundhra Chemicals Private Limited",
+    "cin": "U49984TG2022PTC109316",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "2022-04-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 24200000
+  },
+  {
+    "id": 70,
+    "name": "Zephyrus Infra India Private Limited",
+    "cin": "U83705RJ2001PTC109453",
+    "state": "Rajasthan",
+    "status": "Amalgamated",
+    "incorporationDate": "2001-03-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 15400000
+  },
+  {
+    "id": 71,
+    "name": "Tarangini Agro India Private Limited",
+    "cin": "U76544GJ1992PTC109590",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "1992-06-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 47900000
+  },
+  {
+    "id": 72,
+    "name": "Devgiri Agro Private Limited",
+    "cin": "U68945UP1997PTC109727",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1997-02-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 12900000
+  },
+  {
+    "id": 73,
+    "name": "Devgiri Textiles Private Limited",
+    "cin": "U93631MH2005PTC109864",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2005-01-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 15100000
+  },
+  {
+    "id": 74,
+    "name": "Udayan Electricals India Private Limited",
+    "cin": "U56357KL2023PTC110001",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2023-03-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 33000000
+  },
+  {
+    "id": 75,
+    "name": "Manthan Trading Private Limited",
+    "cin": "U45539WB2009PTC110138",
+    "state": "West Bengal",
+    "status": "Strike Off",
+    "incorporationDate": "2009-09-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 44400000
+  },
+  {
+    "id": 76,
+    "name": "Zephyrus Chemicals Private Limited",
+    "cin": "U63757MH1997PTC110275",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "1997-04-22",
+    "oldNames": [],
+    "paidUpCapitalInr": 27200000
+  },
+  {
+    "id": 77,
+    "name": "Kaveriya Electricals Limited",
+    "cin": "U52577TN2024PLC110412",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2024-12-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 48200000
+  },
+  {
+    "id": 78,
+    "name": "Sahyadriya Trading India Private Limited",
+    "cin": "U91852TN2008PTC110549",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2008-09-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 16200000
+  },
+  {
+    "id": 79,
+    "name": "Indrayani Chemicals India Private Limited",
+    "cin": "U25393KL2019PTC110686",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2019-08-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 49000000
+  },
+  {
+    "id": 80,
+    "name": "Bluepeak Electricals Private Limited",
+    "cin": "U41446RJ1996PTC110823",
+    "state": "Rajasthan",
+    "status": "Amalgamated",
+    "incorporationDate": "1996-11-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 32900000
+  },
+  {
+    "id": 81,
+    "name": "Chandika Infra Private Limited",
+    "cin": "U82246UP1986PTC110960",
+    "state": "Uttar Pradesh",
+    "status": "Amalgamated",
+    "incorporationDate": "1986-11-10",
+    "oldNames": [
+      "Vasundhra Trading Private Limited"
+    ],
+    "paidUpCapitalInr": 35400000
+  },
+  {
+    "id": 82,
+    "name": "Aarohan Steels Private Limited",
+    "cin": "U33639UP1993PTC111097",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1993-11-02",
+    "oldNames": [
+      "Parvatiya Logistics Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 31800000
+  },
+  {
+    "id": 83,
+    "name": "Sahyadriya Healthcare Private Limited",
+    "cin": "U29020RJ1998PTC111234",
+    "state": "Rajasthan",
+    "status": "Under Liquidation",
+    "incorporationDate": "1998-09-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 45900000
+  },
+  {
+    "id": 84,
+    "name": "Girnar Infra Private Limited",
+    "cin": "U67470KL2012PTC111371",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2012-06-22",
+    "oldNames": [],
+    "paidUpCapitalInr": 29800000
+  },
+  {
+    "id": 85,
+    "name": "Udayan Packaging Limited",
+    "cin": "U99971RJ1991PLC111508",
+    "state": "Rajasthan",
+    "status": "Under Liquidation",
+    "incorporationDate": "1991-08-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 47600000
+  },
+  {
+    "id": 86,
+    "name": "Parvatiya Agro Private Limited",
+    "cin": "U72092WB2015PTC111645",
+    "state": "West Bengal",
+    "status": "Amalgamated",
+    "incorporationDate": "2015-07-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 29600000
+  },
+  {
+    "id": 87,
+    "name": "Udayan Textiles India Private Limited",
+    "cin": "U57887TG1997PTC111782",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "1997-03-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 36500000
+  },
+  {
+    "id": 88,
+    "name": "Harbourly Foods Private Limited",
+    "cin": "U71593WB2006PTC111919",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2006-12-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 1800000
+  },
+  {
+    "id": 89,
+    "name": "Orchidale Textiles Private Limited",
+    "cin": "U45582DL2000PTC112056",
+    "state": "Delhi",
+    "status": "Strike Off",
+    "incorporationDate": "2000-12-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 24900000
+  },
+  {
+    "id": 90,
+    "name": "Quillon Trading Limited",
+    "cin": "U18201KL2015PLC112193",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2015-10-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 7800000
+  },
+  {
+    "id": 91,
+    "name": "Chandika Agro Private Limited",
+    "cin": "U79530TN2001PTC112330",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2001-01-01",
+    "oldNames": [
+      "Parvatiya Agro Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 17700000
+  },
+  {
+    "id": 92,
+    "name": "Jaldhara Logistics Private Limited",
+    "cin": "U70611TG2018PTC112467",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "2018-04-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 38100000
+  },
+  {
+    "id": 93,
+    "name": "Quillon Healthcare Private Limited",
+    "cin": "U97677WB2009PTC112604",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2009-10-22",
+    "oldNames": [],
+    "paidUpCapitalInr": 20600000
+  },
+  {
+    "id": 94,
+    "name": "Vasundhra Chemicals Private Limited",
+    "cin": "U48857TN2005PTC112741",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2005-09-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 45100000
+  },
+  {
+    "id": 95,
+    "name": "Yashodeep Agro India Limited",
+    "cin": "U43645GJ2005PLC112878",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2005-10-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 31200000
+  },
+  {
+    "id": 96,
+    "name": "Chandika Electricals Private Limited",
+    "cin": "U73449RJ2021PTC113015",
+    "state": "Rajasthan",
+    "status": "Amalgamated",
+    "incorporationDate": "2021-11-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 27600000
+  },
+  {
+    "id": 97,
+    "name": "Aarohan Chemicals India Private Limited",
+    "cin": "U74676WB2022PTC113152",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2022-11-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 1400000
+  },
+  {
+    "id": 98,
+    "name": "Vasundhra Electricals India Private Limited",
+    "cin": "U14745KA2000PTC113289",
+    "state": "Karnataka",
+    "status": "Amalgamated",
+    "incorporationDate": "2000-09-12",
+    "oldNames": [],
+    "paidUpCapitalInr": 43600000
+  },
+  {
+    "id": 99,
+    "name": "Lotusfield Trading Private Limited",
+    "cin": "U21321UP1986PTC113426",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1986-04-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 22700000
+  },
+  {
+    "id": 100,
+    "name": "Devgiri Textiles Private Limited",
+    "cin": "U63084KA1992PTC113563",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "1992-04-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 28800000
+  },
+  {
+    "id": 101,
+    "name": "Westbrooke Trading Limited",
+    "cin": "U10581WB2014PLC113700",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2014-12-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 39100000
+  },
+  {
+    "id": 102,
+    "name": "Lotusfield Trading Private Limited",
+    "cin": "U44247WB2021PTC113837",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2021-06-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 28300000
+  },
+  {
+    "id": 103,
+    "name": "Manthan Infra Private Limited",
+    "cin": "U67404TN1997PTC113974",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "1997-11-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 19700000
+  },
+  {
+    "id": 104,
+    "name": "Yashodeep Packaging Private Limited",
+    "cin": "U45760DL1987PTC114111",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1987-05-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 16600000
+  },
+  {
+    "id": 105,
+    "name": "Kaveriya Infra India Private Limited",
+    "cin": "U42967DL2009PTC114248",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2009-10-13",
+    "oldNames": [],
+    "paidUpCapitalInr": 31700000
+  },
+  {
+    "id": 106,
+    "name": "Westbrooke Foods Private Limited",
+    "cin": "U42723KL2017PTC114385",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2017-03-23",
+    "oldNames": [
+      "Vasundhra Healthcare Private Limited"
+    ],
+    "paidUpCapitalInr": 16500000
+  },
+  {
+    "id": 107,
+    "name": "Parvatiya Healthcare Limited",
+    "cin": "U79184TG2002PLC114522",
+    "state": "Telangana",
+    "status": "Under Liquidation",
+    "incorporationDate": "2002-07-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 46000000
+  },
+  {
+    "id": 108,
+    "name": "Harbourly Electricals India Private Limited",
+    "cin": "U35672MH2006PTC114659",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2006-08-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 16200000
+  },
+  {
+    "id": 109,
+    "name": "Harbourly Trading Limited",
+    "cin": "U23118KA1990PLC114796",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "1990-03-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 8200000
+  },
+  {
+    "id": 110,
+    "name": "Everline Healthcare Private Limited",
+    "cin": "U42594TN2009PTC114933",
+    "state": "Tamil Nadu",
+    "status": "Amalgamated",
+    "incorporationDate": "2009-03-25",
+    "oldNames": [
+      "Manthan Steels Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 48100000
+  },
+  {
+    "id": 111,
+    "name": "Orchidale Chemicals Limited",
+    "cin": "U51154UP1988PLC115070",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1988-08-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 12500000
+  },
+  {
+    "id": 112,
+    "name": "Tarangini Foods Private Limited",
+    "cin": "U95186RJ1992PTC115207",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1992-11-03",
+    "oldNames": [
+      "Lotusfield Healthcare Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 7300000
+  },
+  {
+    "id": 113,
+    "name": "Westbrooke Electricals India Private Limited",
+    "cin": "U47588MH2011PTC115344",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2011-12-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 39700000
+  },
+  {
+    "id": 114,
+    "name": "Parvatiya Steels Private Limited",
+    "cin": "U98412WB1992PTC115481",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "1992-04-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 33100000
+  },
+  {
+    "id": 115,
+    "name": "Zephyrus Electricals Limited",
+    "cin": "U38706TN2009PLC115618",
+    "state": "Tamil Nadu",
+    "status": "Strike Off",
+    "incorporationDate": "2009-01-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 10300000
+  },
+  {
+    "id": 116,
+    "name": "Jaldhara Infra (India) Private Limited",
+    "cin": "U36166RJ1988PTC115755",
+    "state": "Rajasthan",
+    "status": "Under Liquidation",
+    "incorporationDate": "1988-11-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 2500000
+  },
+  {
+    "id": 117,
+    "name": "Quillon Healthcare Private Limited",
+    "cin": "U97647KA2016PTC115892",
+    "state": "Karnataka",
+    "status": "Strike Off",
+    "incorporationDate": "2016-05-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 1100000
+  },
+  {
+    "id": 118,
+    "name": "Orchidale Foods Private Limited",
+    "cin": "U42433UP1990PTC116029",
+    "state": "Uttar Pradesh",
+    "status": "Under Liquidation",
+    "incorporationDate": "1990-05-09",
+    "oldNames": [
+      "Devgiri Software Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 8400000
+  },
+  {
+    "id": 119,
+    "name": "Parvatiya Infra Limited",
+    "cin": "U97378DL2011PLC116166",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2011-07-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 16000000
+  },
+  {
+    "id": 120,
+    "name": "Devgiri Chemicals Private Limited",
+    "cin": "U52469TN2007PTC116303",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2007-07-28",
+    "oldNames": [
+      "Udayan Chemicals Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 24000000
+  },
+  {
+    "id": 121,
+    "name": "Orchidale Software Private Limited",
+    "cin": "U37930UP2024PTC116440",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2024-11-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 10600000
+  },
+  {
+    "id": 122,
+    "name": "Parvatiya Infra Limited",
+    "cin": "U69598RJ2010PLC116577",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2010-09-13",
+    "oldNames": [
+      "Lotusfield Packaging Limited"
+    ],
+    "paidUpCapitalInr": 19000000
+  },
+  {
+    "id": 123,
+    "name": "Orchidale Textiles Private Limited",
+    "cin": "U11129GJ2002PTC116714",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2002-12-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 29300000
+  },
+  {
+    "id": 124,
+    "name": "Vasundhra Foods India Private Limited",
+    "cin": "U47294WB2019PTC116851",
+    "state": "West Bengal",
+    "status": "Under Liquidation",
+    "incorporationDate": "2019-02-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 38900000
+  },
+  {
+    "id": 125,
+    "name": "Devgiri Infra Private Limited",
+    "cin": "U99924WB1995PTC116988",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "1995-06-04",
+    "oldNames": [
+      "Rangoliya Chemicals Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 37500000
+  },
+  {
+    "id": 126,
+    "name": "Girnar Chemicals Limited",
+    "cin": "U50278KA2022PLC117125",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2022-03-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 28000000
+  },
+  {
+    "id": 127,
+    "name": "Girnar Healthcare Private Limited",
+    "cin": "U29988TG1989PTC117262",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "1989-05-06",
+    "oldNames": [
+      "Tarangini Healthcare Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 43700000
+  },
+  {
+    "id": 128,
+    "name": "Falconry Chemicals Limited",
+    "cin": "U14443RJ2010PLC117399",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2010-07-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 15500000
+  },
+  {
+    "id": 129,
+    "name": "Vasundhra Healthcare Private Limited",
+    "cin": "U69439KL2013PTC117536",
+    "state": "Kerala",
+    "status": "Under Liquidation",
+    "incorporationDate": "2013-07-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 20200000
+  },
+  {
+    "id": 130,
+    "name": "Manthan Agro Private Limited",
+    "cin": "U98838TN2007PTC117673",
+    "state": "Tamil Nadu",
+    "status": "Amalgamated",
+    "incorporationDate": "2007-02-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 14400000
+  },
+  {
+    "id": 131,
+    "name": "Parvatiya Textiles Private Limited",
+    "cin": "U85502WB1985PTC117810",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "1985-07-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 12200000
+  },
+  {
+    "id": 132,
+    "name": "Everline Infra (India) Private Limited",
+    "cin": "U94447TG1988PTC117947",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "1988-02-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 46800000
+  },
+  {
+    "id": 133,
+    "name": "Quillon Textiles Private Limited",
+    "cin": "U70670WB2013PTC118084",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2013-08-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 38700000
+  },
+  {
+    "id": 134,
+    "name": "Devgiri Textiles India Limited",
+    "cin": "U62601MH2000PLC118221",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2000-04-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 26800000
+  },
+  {
+    "id": 135,
+    "name": "Devgiri Logistics India Private Limited",
+    "cin": "U91605KA2002PTC118358",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2002-10-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 4400000
+  },
+  {
+    "id": 136,
+    "name": "Harbourly Steels Private Limited",
+    "cin": "U38150KA2014PTC118495",
+    "state": "Karnataka",
+    "status": "Amalgamated",
+    "incorporationDate": "2014-12-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 24800000
+  },
+  {
+    "id": 137,
+    "name": "Lotusfield Textiles Private Limited",
+    "cin": "U37990DL2004PTC118632",
+    "state": "Delhi",
+    "status": "Amalgamated",
+    "incorporationDate": "2004-11-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 33600000
+  },
+  {
+    "id": 138,
+    "name": "Zephyrus Trading Private Limited",
+    "cin": "U47141KL1986PTC118769",
+    "state": "Kerala",
+    "status": "Strike Off",
+    "incorporationDate": "1986-09-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 44200000
+  },
+  {
+    "id": 139,
+    "name": "Westbrooke Steels Private Limited",
+    "cin": "U48159TN2008PTC118906",
+    "state": "Tamil Nadu",
+    "status": "Under Liquidation",
+    "incorporationDate": "2008-05-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 41100000
+  },
+  {
+    "id": 140,
+    "name": "Manthan Software India Private Limited",
+    "cin": "U26690KA2015PTC119043",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2015-06-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 26300000
+  },
+  {
+    "id": 141,
+    "name": "Harbourly Steels Private Limited",
+    "cin": "U71546RJ2001PTC119180",
+    "state": "Rajasthan",
+    "status": "Amalgamated",
+    "incorporationDate": "2001-03-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 7800000
+  },
+  {
+    "id": 142,
+    "name": "Girnar Steels India Private Limited",
+    "cin": "U49748UP2014PTC119317",
+    "state": "Uttar Pradesh",
+    "status": "Strike Off",
+    "incorporationDate": "2014-08-19",
+    "oldNames": [
+      "Vasundhra Textiles Private Limited"
+    ],
+    "paidUpCapitalInr": 40100000
+  },
+  {
+    "id": 143,
+    "name": "Harbourly Healthcare India Limited",
+    "cin": "U92234UP1995PLC119454",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1995-07-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 28000000
+  },
+  {
+    "id": 144,
+    "name": "Manthan Foods India Private Limited",
+    "cin": "U48518UP2016PTC119591",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2016-01-22",
+    "oldNames": [],
+    "paidUpCapitalInr": 700000
+  },
+  {
+    "id": 145,
+    "name": "Nilgirica Agro Private Limited",
+    "cin": "U36884MH2011PTC119728",
+    "state": "Maharashtra",
+    "status": "Under Liquidation",
+    "incorporationDate": "2011-03-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 39000000
+  },
+  {
+    "id": 146,
+    "name": "Udayan Electricals Private Limited",
+    "cin": "U55338UP1985PTC119865",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1985-03-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 27600000
+  },
+  {
+    "id": 147,
+    "name": "Falconry Healthcare India Private Limited",
+    "cin": "U86183KA1989PTC120002",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "1989-12-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 8000000
+  },
+  {
+    "id": 148,
+    "name": "Tarangini Chemicals (India) Private Limited",
+    "cin": "U63994GJ2001PTC120139",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2001-07-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 31200000
+  },
+  {
+    "id": 149,
+    "name": "Tarangini Electricals Private Limited",
+    "cin": "U41329DL1998PTC120276",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1998-09-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 29300000
+  },
+  {
+    "id": 150,
+    "name": "Yashodeep Chemicals Limited",
+    "cin": "U98966KA1996PLC120413",
+    "state": "Karnataka",
+    "status": "Strike Off",
+    "incorporationDate": "1996-02-01",
+    "oldNames": [
+      "Parvatiya Healthcare Limited"
+    ],
+    "paidUpCapitalInr": 35000000
+  },
+  {
+    "id": 151,
+    "name": "Devgiri Infra India Private Limited",
+    "cin": "U51131TN2014PTC120550",
+    "state": "Tamil Nadu",
+    "status": "Under Liquidation",
+    "incorporationDate": "2014-05-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 37800000
+  },
+  {
+    "id": 152,
+    "name": "Zephyrus Packaging India Private Limited",
+    "cin": "U34244WB2018PTC120687",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2018-10-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 26800000
+  },
+  {
+    "id": 153,
+    "name": "Westbrooke Textiles Private Limited",
+    "cin": "U33420WB1989PTC120824",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "1989-12-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 6200000
+  },
+  {
+    "id": 154,
+    "name": "Tarangini Chemicals (India) Private Limited",
+    "cin": "U73577KL2009PTC120961",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2009-04-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 19800000
+  },
+  {
+    "id": 155,
+    "name": "Everline Logistics Private Limited",
+    "cin": "U42261UP1988PTC121098",
+    "state": "Uttar Pradesh",
+    "status": "Strike Off",
+    "incorporationDate": "1988-09-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 9300000
+  },
+  {
+    "id": 156,
+    "name": "Westbrooke Packaging Private Limited",
+    "cin": "U42415TG2017PTC121235",
+    "state": "Telangana",
+    "status": "Strike Off",
+    "incorporationDate": "2017-05-03",
+    "oldNames": [],
+    "paidUpCapitalInr": 28600000
+  },
+  {
+    "id": 157,
+    "name": "Rangoliya Chemicals Private Limited",
+    "cin": "U69098MH2014PTC121372",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2014-10-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 19700000
+  },
+  {
+    "id": 158,
+    "name": "Devgiri Logistics Private Limited",
+    "cin": "U22407TN1988PTC121509",
+    "state": "Tamil Nadu",
+    "status": "Strike Off",
+    "incorporationDate": "1988-09-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 34900000
+  },
+  {
+    "id": 159,
+    "name": "Orchidale Infra Private Limited",
+    "cin": "U15596KL1997PTC121646",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "1997-06-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 20300000
+  },
+  {
+    "id": 160,
+    "name": "Harbourly Electricals India Limited",
+    "cin": "U53661WB1995PLC121783",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "1995-11-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 3900000
+  },
+  {
+    "id": 161,
+    "name": "Falconry Logistics Private Limited",
+    "cin": "U42897KA2013PTC121920",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2013-08-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 24200000
+  },
+  {
+    "id": 162,
+    "name": "Manthan Infra Private Limited",
+    "cin": "U70324KL1998PTC122057",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "1998-12-12",
+    "oldNames": [
+      "Quillon Trading Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 27200000
+  },
+  {
+    "id": 163,
+    "name": "Kaveriya Foods Limited",
+    "cin": "U86838GJ2023PLC122194",
+    "state": "Gujarat",
+    "status": "Under Liquidation",
+    "incorporationDate": "2023-11-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 14600000
+  },
+  {
+    "id": 164,
+    "name": "Devgiri Chemicals Private Limited",
+    "cin": "U97758MH2006PTC122331",
+    "state": "Maharashtra",
+    "status": "Amalgamated",
+    "incorporationDate": "2006-09-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 34400000
+  },
+  {
+    "id": 165,
+    "name": "Nilgirica Electricals Private Limited",
+    "cin": "U89543RJ2020PTC122468",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2020-08-13",
+    "oldNames": [
+      "Nilgirica Foods Private Limited"
+    ],
+    "paidUpCapitalInr": 42900000
+  },
+  {
+    "id": 166,
+    "name": "Lotusfield Electricals Private Limited",
+    "cin": "U58154GJ2000PTC122605",
+    "state": "Gujarat",
+    "status": "Under Liquidation",
+    "incorporationDate": "2000-09-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 6900000
+  },
+  {
+    "id": 167,
+    "name": "Parvatiya Healthcare Private Limited",
+    "cin": "U37376DL1997PTC122742",
+    "state": "Delhi",
+    "status": "Under Liquidation",
+    "incorporationDate": "1997-11-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 17200000
+  },
+  {
+    "id": 168,
+    "name": "Yashodeep Infra India Limited",
+    "cin": "U82332DL2012PLC122879",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2012-01-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 1600000
+  },
+  {
+    "id": 169,
+    "name": "Manthan Software India Private Limited",
+    "cin": "U51297DL1992PTC123016",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1992-05-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 38600000
+  },
+  {
+    "id": 170,
+    "name": "Yashodeep Agro India Private Limited",
+    "cin": "U58233WB1995PTC123153",
+    "state": "West Bengal",
+    "status": "Strike Off",
+    "incorporationDate": "1995-08-23",
+    "oldNames": [
+      "Rangoliya Packaging Private Limited"
+    ],
+    "paidUpCapitalInr": 23900000
+  },
+  {
+    "id": 171,
+    "name": "Tarangini Foods Limited",
+    "cin": "U79644KL2024PLC123290",
+    "state": "Kerala",
+    "status": "Strike Off",
+    "incorporationDate": "2024-11-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 48700000
+  },
+  {
+    "id": 172,
+    "name": "Aarohan Infra India Private Limited",
+    "cin": "U63509RJ2008PTC123427",
+    "state": "Rajasthan",
+    "status": "Strike Off",
+    "incorporationDate": "2008-06-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 30000000
+  },
+  {
+    "id": 173,
+    "name": "Jaldhara Infra India Private Limited",
+    "cin": "U66670GJ2020PTC123564",
+    "state": "Gujarat",
+    "status": "Strike Off",
+    "incorporationDate": "2020-06-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 3400000
+  },
+  {
+    "id": 174,
+    "name": "Vasundhra Infra (India) Private Limited",
+    "cin": "U37212GJ2018PTC123701",
+    "state": "Gujarat",
+    "status": "Strike Off",
+    "incorporationDate": "2018-06-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 15900000
+  },
+  {
+    "id": 175,
+    "name": "Udayan Packaging Private Limited",
+    "cin": "U61216RJ2020PTC123838",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2020-10-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 6800000
+  },
+  {
+    "id": 176,
+    "name": "Jaldhara Foods India Private Limited",
+    "cin": "U33306WB1994PTC123975",
+    "state": "West Bengal",
+    "status": "Amalgamated",
+    "incorporationDate": "1994-06-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 26300000
+  },
+  {
+    "id": 177,
+    "name": "Aarohan Foods Private Limited",
+    "cin": "U26090DL2003PTC124112",
+    "state": "Delhi",
+    "status": "Under Liquidation",
+    "incorporationDate": "2003-08-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 5000000
+  },
+  {
+    "id": 178,
+    "name": "Falconry Steels Limited",
+    "cin": "U33442TG2006PLC124249",
+    "state": "Telangana",
+    "status": "Strike Off",
+    "incorporationDate": "2006-05-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 36500000
+  },
+  {
+    "id": 179,
+    "name": "Orchidale Agro Private Limited",
+    "cin": "U94287MH2006PTC124386",
+    "state": "Maharashtra",
+    "status": "Under Liquidation",
+    "incorporationDate": "2006-12-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 2700000
+  },
+  {
+    "id": 180,
+    "name": "Zephyrus Healthcare India Private Limited",
+    "cin": "U29338KA2014PTC124523",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2014-09-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 36000000
+  },
+  {
+    "id": 181,
+    "name": "Aarohan Agro Private Limited",
+    "cin": "U62177TG1996PTC124660",
+    "state": "Telangana",
+    "status": "Amalgamated",
+    "incorporationDate": "1996-08-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 9400000
+  },
+  {
+    "id": 182,
+    "name": "Lotusfield Software Private Limited",
+    "cin": "U38073MH1994PTC124797",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "1994-09-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 3000000
+  },
+  {
+    "id": 183,
+    "name": "Parvatiya Infra Private Limited",
+    "cin": "U32504WB1995PTC124934",
+    "state": "West Bengal",
+    "status": "Strike Off",
+    "incorporationDate": "1995-08-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 38700000
+  },
+  {
+    "id": 184,
+    "name": "Aarohan Agro Limited",
+    "cin": "U84883GJ2013PLC125071",
+    "state": "Gujarat",
+    "status": "Strike Off",
+    "incorporationDate": "2013-06-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 21400000
+  },
+  {
+    "id": 185,
+    "name": "Vasundhra Software Private Limited",
+    "cin": "U10324KL2021PTC125208",
+    "state": "Kerala",
+    "status": "Amalgamated",
+    "incorporationDate": "2021-10-14",
+    "oldNames": [],
+    "paidUpCapitalInr": 6000000
+  },
+  {
+    "id": 186,
+    "name": "Lotusfield Textiles India Private Limited",
+    "cin": "U95995MH2011PTC125345",
+    "state": "Maharashtra",
+    "status": "Under Liquidation",
+    "incorporationDate": "2011-02-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 49200000
+  },
+  {
+    "id": 187,
+    "name": "Nilgirica Infra Private Limited",
+    "cin": "U57268TN2013PTC125482",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2013-02-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 30000000
+  },
+  {
+    "id": 188,
+    "name": "Indrayani Trading Private Limited",
+    "cin": "U87127GJ2011PTC125619",
+    "state": "Gujarat",
+    "status": "Under Liquidation",
+    "incorporationDate": "2011-03-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 25400000
+  },
+  {
+    "id": 189,
+    "name": "Manthan Logistics Private Limited",
+    "cin": "U36240MH2012PTC125756",
+    "state": "Maharashtra",
+    "status": "Amalgamated",
+    "incorporationDate": "2012-01-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 12900000
+  },
+  {
+    "id": 190,
+    "name": "Harbourly Chemicals India Private Limited",
+    "cin": "U48034WB2011PTC125893",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2011-10-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 29400000
+  },
+  {
+    "id": 191,
+    "name": "Nilgirica Agro India Private Limited",
+    "cin": "U18346GJ2013PTC126030",
+    "state": "Gujarat",
+    "status": "Amalgamated",
+    "incorporationDate": "2013-03-07",
+    "oldNames": [
+      "Jaldhara Healthcare Private Limited"
+    ],
+    "paidUpCapitalInr": 34600000
+  },
+  {
+    "id": 192,
+    "name": "Tarangini Textiles Private Limited",
+    "cin": "U66016DL1992PTC126167",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1992-09-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 19800000
+  },
+  {
+    "id": 193,
+    "name": "Everline Software India Private Limited",
+    "cin": "U84112MH2011PTC126304",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2011-11-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 12600000
+  },
+  {
+    "id": 194,
+    "name": "Bluepeak Software India Private Limited",
+    "cin": "U26831RJ2022PTC126441",
+    "state": "Rajasthan",
+    "status": "Strike Off",
+    "incorporationDate": "2022-04-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 3400000
+  },
+  {
+    "id": 195,
+    "name": "Lotusfield Healthcare Private Limited",
+    "cin": "U90022DL2017PTC126578",
+    "state": "Delhi",
+    "status": "Strike Off",
+    "incorporationDate": "2017-12-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 39200000
+  },
+  {
+    "id": 196,
+    "name": "Yashodeep Agro Private Limited",
+    "cin": "U20269DL1985PTC126715",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1985-12-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 46700000
+  },
+  {
+    "id": 197,
+    "name": "Bluepeak Healthcare Private Limited",
+    "cin": "U26088TG2021PTC126852",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "2021-01-07",
+    "oldNames": [
+      "Everline Steels Private Limited"
+    ],
+    "paidUpCapitalInr": 15800000
+  },
+  {
+    "id": 198,
+    "name": "Sahyadriya Trading Private Limited",
+    "cin": "U80135RJ2020PTC126989",
+    "state": "Rajasthan",
+    "status": "Amalgamated",
+    "incorporationDate": "2020-09-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 17800000
+  },
+  {
+    "id": 199,
+    "name": "Devgiri Healthcare India Private Limited",
+    "cin": "U23730KA2011PTC127126",
+    "state": "Karnataka",
+    "status": "Strike Off",
+    "incorporationDate": "2011-02-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 13900000
+  },
+  {
+    "id": 200,
+    "name": "Yashodeep Chemicals India Private Limited",
+    "cin": "U99784MH2000PTC127263",
+    "state": "Maharashtra",
+    "status": "Under Liquidation",
+    "incorporationDate": "2000-01-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 33600000
+  },
+  {
+    "id": 201,
+    "name": "Rangoliya Logistics Private Limited",
+    "cin": "U62781DL1993PTC127400",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1993-10-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 37400000
+  },
+  {
+    "id": 202,
+    "name": "Yashodeep Packaging Private Limited",
+    "cin": "U88242GJ1997PTC127537",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "1997-10-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 22800000
+  },
+  {
+    "id": 203,
+    "name": "Rangoliya Healthcare India Private Limited",
+    "cin": "U50539TG2009PTC127674",
+    "state": "Telangana",
+    "status": "Under Liquidation",
+    "incorporationDate": "2009-04-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 4500000
+  },
+  {
+    "id": 204,
+    "name": "Westbrooke Infra Private Limited",
+    "cin": "U96072WB1993PTC127811",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "1993-05-13",
+    "oldNames": [],
+    "paidUpCapitalInr": 45000000
+  },
+  {
+    "id": 205,
+    "name": "Jaldhara Trading Private Limited",
+    "cin": "U24017WB2005PTC127948",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2005-06-16",
+    "oldNames": [
+      "Indrayani Healthcare Private Limited"
+    ],
+    "paidUpCapitalInr": 33700000
+  },
+  {
+    "id": 206,
+    "name": "Parvatiya Foods India Private Limited",
+    "cin": "U24501GJ2001PTC128085",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2001-11-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 40500000
+  },
+  {
+    "id": 207,
+    "name": "Sahyadriya Infra India Private Limited",
+    "cin": "U49277UP1986PTC128222",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1986-07-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 19700000
+  },
+  {
+    "id": 208,
+    "name": "Indrayani Agro Private Limited",
+    "cin": "U90388TN1995PTC128359",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "1995-07-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 38600000
+  },
+  {
+    "id": 209,
+    "name": "Bluepeak Trading Private Limited",
+    "cin": "U97771WB2000PTC128496",
+    "state": "West Bengal",
+    "status": "Under Liquidation",
+    "incorporationDate": "2000-01-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 12200000
+  },
+  {
+    "id": 210,
+    "name": "Devgiri Trading Private Limited",
+    "cin": "U15982MH2003PTC128633",
+    "state": "Maharashtra",
+    "status": "Under Liquidation",
+    "incorporationDate": "2003-04-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 21200000
+  },
+  {
+    "id": 211,
+    "name": "Indrayani Healthcare India Private Limited",
+    "cin": "U23979UP2017PTC128770",
+    "state": "Uttar Pradesh",
+    "status": "Amalgamated",
+    "incorporationDate": "2017-03-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 27200000
+  },
+  {
+    "id": 212,
+    "name": "Girnar Chemicals India Private Limited",
+    "cin": "U69587KA1997PTC128907",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "1997-12-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 37700000
+  },
+  {
+    "id": 213,
+    "name": "Kaveriya Packaging India Private Limited",
+    "cin": "U97471DL1989PTC129044",
+    "state": "Delhi",
+    "status": "Under Liquidation",
+    "incorporationDate": "1989-02-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 26200000
+  },
+  {
+    "id": 214,
+    "name": "Orchidale Electricals Private Limited",
+    "cin": "U93599UP2012PTC129181",
+    "state": "Uttar Pradesh",
+    "status": "Strike Off",
+    "incorporationDate": "2012-04-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 19500000
+  },
+  {
+    "id": 215,
+    "name": "Aarohan Logistics Private Limited",
+    "cin": "U19826UP2022PTC129318",
+    "state": "Uttar Pradesh",
+    "status": "Amalgamated",
+    "incorporationDate": "2022-07-18",
+    "oldNames": [
+      "Westbrooke Healthcare Private Limited"
+    ],
+    "paidUpCapitalInr": 200000
+  },
+  {
+    "id": 216,
+    "name": "Indrayani Textiles Private Limited",
+    "cin": "U17727GJ1991PTC129455",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "1991-04-12",
+    "oldNames": [],
+    "paidUpCapitalInr": 7400000
+  },
+  {
+    "id": 217,
+    "name": "Kaveriya Trading Private Limited",
+    "cin": "U50182KA1985PTC129592",
+    "state": "Karnataka",
+    "status": "Strike Off",
+    "incorporationDate": "1985-04-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 14300000
+  },
+  {
+    "id": 218,
+    "name": "Bluepeak Foods Private Limited",
+    "cin": "U73435TN2002PTC129729",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2002-03-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 27400000
+  },
+  {
+    "id": 219,
+    "name": "Sahyadriya Packaging India Private Limited",
+    "cin": "U60537GJ1991PTC129866",
+    "state": "Gujarat",
+    "status": "Strike Off",
+    "incorporationDate": "1991-01-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 37500000
+  },
+  {
+    "id": 220,
+    "name": "Quillon Agro Private Limited",
+    "cin": "U35784DL2016PTC130003",
+    "state": "Delhi",
+    "status": "Under Liquidation",
+    "incorporationDate": "2016-06-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 20600000
+  },
+  {
+    "id": 221,
+    "name": "Zephyrus Healthcare Private Limited",
+    "cin": "U94503KA2024PTC130140",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2024-12-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 41000000
+  },
+  {
+    "id": 222,
+    "name": "Manthan Textiles India Private Limited",
+    "cin": "U56060KL2000PTC130277",
+    "state": "Kerala",
+    "status": "Amalgamated",
+    "incorporationDate": "2000-01-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 21100000
+  },
+  {
+    "id": 223,
+    "name": "Parvatiya Trading Private Limited",
+    "cin": "U32060KA1993PTC130414",
+    "state": "Karnataka",
+    "status": "Strike Off",
+    "incorporationDate": "1993-05-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 4000000
+  },
+  {
+    "id": 224,
+    "name": "Westbrooke Textiles Private Limited",
+    "cin": "U11134TN2000PTC130551",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2000-05-18",
+    "oldNames": [
+      "Quillon Packaging Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 21100000
+  },
+  {
+    "id": 225,
+    "name": "Indrayani Chemicals India Limited",
+    "cin": "U26723RJ1993PLC130688",
+    "state": "Rajasthan",
+    "status": "Amalgamated",
+    "incorporationDate": "1993-03-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 29800000
+  },
+  {
+    "id": 226,
+    "name": "Vasundhra Electricals India Private Limited",
+    "cin": "U29132KA2018PTC130825",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2018-02-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 48600000
+  },
+  {
+    "id": 227,
+    "name": "Indrayani Electricals India Private Limited",
+    "cin": "U13967KL2020PTC130962",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2020-11-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 13100000
+  },
+  {
+    "id": 228,
+    "name": "Indrayani Trading Private Limited",
+    "cin": "U71977RJ1991PTC131099",
+    "state": "Rajasthan",
+    "status": "Under Liquidation",
+    "incorporationDate": "1991-03-12",
+    "oldNames": [],
+    "paidUpCapitalInr": 15300000
+  },
+  {
+    "id": 229,
+    "name": "Sahyadriya Steels Private Limited",
+    "cin": "U42179MH2013PTC131236",
+    "state": "Maharashtra",
+    "status": "Strike Off",
+    "incorporationDate": "2013-06-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 43800000
+  },
+  {
+    "id": 230,
+    "name": "Udayan Chemicals Private Limited",
+    "cin": "U59778KL1992PTC131373",
+    "state": "Kerala",
+    "status": "Amalgamated",
+    "incorporationDate": "1992-05-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 49900000
+  },
+  {
+    "id": 231,
+    "name": "Quillon Steels India Private Limited",
+    "cin": "U59293TG2008PTC131510",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "2008-09-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 29300000
+  },
+  {
+    "id": 232,
+    "name": "Vasundhra Packaging Private Limited",
+    "cin": "U92931MH1996PTC131647",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "1996-02-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 18900000
+  },
+  {
+    "id": 233,
+    "name": "Girnar Steels Limited",
+    "cin": "U87799RJ2020PLC131784",
+    "state": "Rajasthan",
+    "status": "Strike Off",
+    "incorporationDate": "2020-12-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 4900000
+  },
+  {
+    "id": 234,
+    "name": "Girnar Textiles India Private Limited",
+    "cin": "U27176KA1989PTC131921",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "1989-08-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 39300000
+  },
+  {
+    "id": 235,
+    "name": "Jaldhara Healthcare Private Limited",
+    "cin": "U68183UP1994PTC132058",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1994-07-07",
+    "oldNames": [
+      "Indrayani Trading Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 35600000
+  },
+  {
+    "id": 236,
+    "name": "Quillon Infra Private Limited",
+    "cin": "U16838UP1988PTC132195",
+    "state": "Uttar Pradesh",
+    "status": "Amalgamated",
+    "incorporationDate": "1988-12-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 8300000
+  },
+  {
+    "id": 237,
+    "name": "Everline Steels Limited",
+    "cin": "U15437KA2015PLC132332",
+    "state": "Karnataka",
+    "status": "Under Liquidation",
+    "incorporationDate": "2015-03-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 2900000
+  },
+  {
+    "id": 238,
+    "name": "Manthan Trading India Private Limited",
+    "cin": "U70026RJ2018PTC132469",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2018-03-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 28900000
+  },
+  {
+    "id": 239,
+    "name": "Harbourly Chemicals India Private Limited",
+    "cin": "U30342KA2021PTC132606",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2021-04-08",
+    "oldNames": [
+      "Jaldhara Software Private Limited"
+    ],
+    "paidUpCapitalInr": 32400000
+  },
+  {
+    "id": 240,
+    "name": "Parvatiya Packaging Private Limited",
+    "cin": "U21607TG1997PTC132743",
+    "state": "Telangana",
+    "status": "Under Liquidation",
+    "incorporationDate": "1997-10-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 47700000
+  },
+  {
+    "id": 241,
+    "name": "Everline Electricals India Private Limited",
+    "cin": "U14877WB2011PTC132880",
+    "state": "West Bengal",
+    "status": "Amalgamated",
+    "incorporationDate": "2011-02-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 27500000
+  },
+  {
+    "id": 242,
+    "name": "Jaldhara Packaging India Limited",
+    "cin": "U11172GJ2007PLC133017",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2007-01-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 3100000
+  },
+  {
+    "id": 243,
+    "name": "Devgiri Textiles Private Limited",
+    "cin": "U93600GJ1999PTC133154",
+    "state": "Gujarat",
+    "status": "Amalgamated",
+    "incorporationDate": "1999-04-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 25500000
+  },
+  {
+    "id": 244,
+    "name": "Vasundhra Chemicals Private Limited",
+    "cin": "U24354DL2019PTC133291",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2019-01-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 41000000
+  },
+  {
+    "id": 245,
+    "name": "Orchidale Infra Private Limited",
+    "cin": "U15661DL1994PTC133428",
+    "state": "Delhi",
+    "status": "Strike Off",
+    "incorporationDate": "1994-06-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 5300000
+  },
+  {
+    "id": 246,
+    "name": "Aarohan Software Private Limited",
+    "cin": "U27749GJ2000PTC133565",
+    "state": "Gujarat",
+    "status": "Strike Off",
+    "incorporationDate": "2000-11-13",
+    "oldNames": [
+      "Udayan Agro Private Limited"
+    ],
+    "paidUpCapitalInr": 10900000
+  },
+  {
+    "id": 247,
+    "name": "Lotusfield Packaging Private Limited",
+    "cin": "U48354KA2018PTC133702",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2018-04-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 6200000
+  },
+  {
+    "id": 248,
+    "name": "Jaldhara Agro India Private Limited",
+    "cin": "U51717DL2009PTC133839",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2009-05-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 29400000
+  },
+  {
+    "id": 249,
+    "name": "Jaldhara Agro Private Limited",
+    "cin": "U86918MH2013PTC133976",
+    "state": "Maharashtra",
+    "status": "Under Liquidation",
+    "incorporationDate": "2013-05-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 27500000
+  },
+  {
+    "id": 250,
+    "name": "Yashodeep Packaging Limited",
+    "cin": "U17533GJ2012PLC134113",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2012-09-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 12800000
+  },
+  {
+    "id": 251,
+    "name": "Jaldhara Infra Private Limited",
+    "cin": "U94425RJ1996PTC134250",
+    "state": "Rajasthan",
+    "status": "Under Liquidation",
+    "incorporationDate": "1996-02-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 24700000
+  },
+  {
+    "id": 252,
+    "name": "Kaveriya Chemicals Private Limited",
+    "cin": "U27588WB2018PTC134387",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2018-09-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 8900000
+  },
+  {
+    "id": 253,
+    "name": "Manthan Healthcare Private Limited",
+    "cin": "U25695RJ1996PTC134524",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1996-12-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 7400000
+  },
+  {
+    "id": 254,
+    "name": "Devgiri Trading Limited",
+    "cin": "U32248DL2004PLC134661",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2004-06-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 24100000
+  },
+  {
+    "id": 255,
+    "name": "Parvatiya Textiles India Private Limited",
+    "cin": "U38652MH2013PTC134798",
+    "state": "Maharashtra",
+    "status": "Strike Off",
+    "incorporationDate": "2013-10-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 200000
+  },
+  {
+    "id": 256,
+    "name": "Parvatiya Trading Private Limited",
+    "cin": "U77445KL2011PTC134935",
+    "state": "Kerala",
+    "status": "Amalgamated",
+    "incorporationDate": "2011-10-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 24300000
+  },
+  {
+    "id": 257,
+    "name": "Harbourly Textiles India Limited",
+    "cin": "U87942KA2007PLC135072",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2007-05-12",
+    "oldNames": [],
+    "paidUpCapitalInr": 5300000
+  },
+  {
+    "id": 258,
+    "name": "Girnar Agro India Private Limited",
+    "cin": "U12898WB2018PTC135209",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2018-09-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 34100000
+  },
+  {
+    "id": 259,
+    "name": "Jaldhara Infra Private Limited",
+    "cin": "U35128RJ1992PTC135346",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1992-11-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 35400000
+  },
+  {
+    "id": 260,
+    "name": "Aarohan Agro Private Limited",
+    "cin": "U67246MH2007PTC135483",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2007-06-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 13900000
+  },
+  {
+    "id": 261,
+    "name": "Kaveriya Chemicals India Private Limited",
+    "cin": "U70639DL1991PTC135620",
+    "state": "Delhi",
+    "status": "Under Liquidation",
+    "incorporationDate": "1991-06-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 19800000
+  },
+  {
+    "id": 262,
+    "name": "Kaveriya Software Private Limited",
+    "cin": "U90039GJ1989PTC135757",
+    "state": "Gujarat",
+    "status": "Amalgamated",
+    "incorporationDate": "1989-03-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 23100000
+  },
+  {
+    "id": 263,
+    "name": "Tarangini Packaging Private Limited",
+    "cin": "U17167UP2001PTC135894",
+    "state": "Uttar Pradesh",
+    "status": "Amalgamated",
+    "incorporationDate": "2001-10-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 1400000
+  },
+  {
+    "id": 264,
+    "name": "Devgiri Software Private Limited",
+    "cin": "U58578KA1989PTC136031",
+    "state": "Karnataka",
+    "status": "Under Liquidation",
+    "incorporationDate": "1989-09-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 39300000
+  },
+  {
+    "id": 265,
+    "name": "Harbourly Logistics Limited",
+    "cin": "U13933MH1991PLC136168",
+    "state": "Maharashtra",
+    "status": "Amalgamated",
+    "incorporationDate": "1991-06-14",
+    "oldNames": [],
+    "paidUpCapitalInr": 2800000
+  },
+  {
+    "id": 266,
+    "name": "Everline Packaging India Limited",
+    "cin": "U27117GJ2000PLC136305",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2000-06-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 48600000
+  },
+  {
+    "id": 267,
+    "name": "Orchidale Agro Private Limited",
+    "cin": "U64181TN2000PTC136442",
+    "state": "Tamil Nadu",
+    "status": "Strike Off",
+    "incorporationDate": "2000-10-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 21100000
+  },
+  {
+    "id": 268,
+    "name": "Rangoliya Logistics Private Limited",
+    "cin": "U98761KA1993PTC136579",
+    "state": "Karnataka",
+    "status": "Under Liquidation",
+    "incorporationDate": "1993-01-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 17000000
+  },
+  {
+    "id": 269,
+    "name": "Quillon Agro Private Limited",
+    "cin": "U20733UP1987PTC136716",
+    "state": "Uttar Pradesh",
+    "status": "Under Liquidation",
+    "incorporationDate": "1987-07-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 12500000
+  },
+  {
+    "id": 270,
+    "name": "Devgiri Agro Private Limited",
+    "cin": "U83523UP2008PTC136853",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2008-05-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 1500000
+  },
+  {
+    "id": 271,
+    "name": "Udayan Healthcare Limited",
+    "cin": "U36867UP2001PLC136990",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2001-07-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 4000000
+  },
+  {
+    "id": 272,
+    "name": "Zephyrus Software Private Limited",
+    "cin": "U30482KA1988PTC137127",
+    "state": "Karnataka",
+    "status": "Amalgamated",
+    "incorporationDate": "1988-02-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 3300000
+  },
+  {
+    "id": 273,
+    "name": "Everline Chemicals Private Limited",
+    "cin": "U90804TG1989PTC137264",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "1989-06-14",
+    "oldNames": [],
+    "paidUpCapitalInr": 200000
+  },
+  {
+    "id": 274,
+    "name": "Quillon Steels India Private Limited",
+    "cin": "U96628UP2019PTC137401",
+    "state": "Uttar Pradesh",
+    "status": "Under Liquidation",
+    "incorporationDate": "2019-09-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 5100000
+  },
+  {
+    "id": 275,
+    "name": "Zephyrus Infra Private Limited",
+    "cin": "U96459MH2012PTC137538",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2012-01-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 1600000
+  },
+  {
+    "id": 276,
+    "name": "Manthan Logistics Limited",
+    "cin": "U10105KL2018PLC137675",
+    "state": "Kerala",
+    "status": "Amalgamated",
+    "incorporationDate": "2018-02-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 30300000
+  },
+  {
+    "id": 277,
+    "name": "Quillon Chemicals Private Limited",
+    "cin": "U80695UP2020PTC137812",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2020-11-03",
+    "oldNames": [
+      "Tarangini Software Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 400000
+  },
+  {
+    "id": 278,
+    "name": "Lotusfield Chemicals India Private Limited",
+    "cin": "U37497DL2000PTC137949",
+    "state": "Delhi",
+    "status": "Under Liquidation",
+    "incorporationDate": "2000-12-06",
+    "oldNames": [
+      "Parvatiya Packaging Private Limited"
+    ],
+    "paidUpCapitalInr": 15200000
+  },
+  {
+    "id": 279,
+    "name": "Indrayani Logistics Limited",
+    "cin": "U73134KA1985PLC138086",
+    "state": "Karnataka",
+    "status": "Under Liquidation",
+    "incorporationDate": "1985-01-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 18700000
+  },
+  {
+    "id": 280,
+    "name": "Aarohan Electricals India Private Limited",
+    "cin": "U68150GJ2015PTC138223",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2015-09-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 15000000
+  },
+  {
+    "id": 281,
+    "name": "Falconry Packaging Private Limited",
+    "cin": "U86163MH2022PTC138360",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2022-03-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 36900000
+  },
+  {
+    "id": 282,
+    "name": "Lotusfield Trading India Limited",
+    "cin": "U18229DL2008PLC138497",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2008-03-12",
+    "oldNames": [],
+    "paidUpCapitalInr": 300000
+  },
+  {
+    "id": 283,
+    "name": "Kaveriya Textiles Private Limited",
+    "cin": "U25734RJ2017PTC138634",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2017-02-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 10100000
+  },
+  {
+    "id": 284,
+    "name": "Lotusfield Logistics India Private Limited",
+    "cin": "U53453DL2009PTC138771",
+    "state": "Delhi",
+    "status": "Amalgamated",
+    "incorporationDate": "2009-10-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 31800000
+  },
+  {
+    "id": 285,
+    "name": "Vasundhra Steels Private Limited",
+    "cin": "U71451TN2007PTC138908",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2007-01-12",
+    "oldNames": [],
+    "paidUpCapitalInr": 28200000
+  },
+  {
+    "id": 286,
+    "name": "Harbourly Software Private Limited",
+    "cin": "U17836GJ2005PTC139045",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2005-01-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 31800000
+  },
+  {
+    "id": 287,
+    "name": "Girnar Software Private Limited",
+    "cin": "U53223KL1998PTC139182",
+    "state": "Kerala",
+    "status": "Strike Off",
+    "incorporationDate": "1998-12-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 11500000
+  },
+  {
+    "id": 288,
+    "name": "Tarangini Software Private Limited",
+    "cin": "U63063RJ2001PTC139319",
+    "state": "Rajasthan",
+    "status": "Strike Off",
+    "incorporationDate": "2001-11-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 12300000
+  },
+  {
+    "id": 289,
+    "name": "Bluepeak Textiles Private Limited",
+    "cin": "U56965RJ2019PTC139456",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2019-11-04",
+    "oldNames": [
+      "Udayan Textiles Private Limited"
+    ],
+    "paidUpCapitalInr": 36100000
+  },
+  {
+    "id": 290,
+    "name": "Indrayani Electricals Private Limited",
+    "cin": "U54287WB1991PTC139593",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "1991-08-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 23400000
+  },
+  {
+    "id": 291,
+    "name": "Westbrooke Packaging Private Limited",
+    "cin": "U23400KL1986PTC139730",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "1986-10-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 24600000
+  },
+  {
+    "id": 292,
+    "name": "Sahyadriya Foods Private Limited",
+    "cin": "U58638TG1987PTC139867",
+    "state": "Telangana",
+    "status": "Strike Off",
+    "incorporationDate": "1987-03-08",
+    "oldNames": [
+      "Kaveriya Chemicals Private Limited"
+    ],
+    "paidUpCapitalInr": 33500000
+  },
+  {
+    "id": 293,
+    "name": "Falconry Logistics India Private Limited",
+    "cin": "U49872DL1994PTC140004",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1994-06-28",
+    "oldNames": [
+      "Girnar Chemicals Private Limited"
+    ],
+    "paidUpCapitalInr": 43500000
+  },
+  {
+    "id": 294,
+    "name": "Bluepeak Steels India Private Limited",
+    "cin": "U21066DL2008PTC140141",
+    "state": "Delhi",
+    "status": "Under Liquidation",
+    "incorporationDate": "2008-07-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 48300000
+  },
+  {
+    "id": 295,
+    "name": "Chandika Packaging India Private Limited",
+    "cin": "U42886WB2002PTC140278",
+    "state": "West Bengal",
+    "status": "Under Liquidation",
+    "incorporationDate": "2002-11-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 48700000
+  },
+  {
+    "id": 296,
+    "name": "Parvatiya Software Private Limited",
+    "cin": "U59791RJ2022PTC140415",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2022-06-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 36000000
+  },
+  {
+    "id": 297,
+    "name": "Manthan Electricals India Private Limited",
+    "cin": "U54469UP2010PTC140552",
+    "state": "Uttar Pradesh",
+    "status": "Under Liquidation",
+    "incorporationDate": "2010-11-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 41200000
+  },
+  {
+    "id": 298,
+    "name": "Devgiri Packaging Private Limited",
+    "cin": "U85016WB1997PTC140689",
+    "state": "West Bengal",
+    "status": "Strike Off",
+    "incorporationDate": "1997-10-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 15000000
+  },
+  {
+    "id": 299,
+    "name": "Quillon Electricals Private Limited",
+    "cin": "U20628UP2023PTC140826",
+    "state": "Uttar Pradesh",
+    "status": "Under Liquidation",
+    "incorporationDate": "2023-01-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 10400000
+  },
+  {
+    "id": 300,
+    "name": "Lotusfield Packaging Private Limited",
+    "cin": "U81354KA2004PTC140963",
+    "state": "Karnataka",
+    "status": "Amalgamated",
+    "incorporationDate": "2004-06-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 44000000
+  },
+  {
+    "id": 301,
+    "name": "Girnar Foods India Private Limited",
+    "cin": "U30258TG2003PTC141100",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "2003-08-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 28700000
+  },
+  {
+    "id": 302,
+    "name": "Girnar Infra Private Limited",
+    "cin": "U18004TN2023PTC141237",
+    "state": "Tamil Nadu",
+    "status": "Under Liquidation",
+    "incorporationDate": "2023-04-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 14400000
+  },
+  {
+    "id": 303,
+    "name": "Everline Steels India Private Limited",
+    "cin": "U92869KA2004PTC141374",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2004-03-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 24400000
+  },
+  {
+    "id": 304,
+    "name": "Chandika Agro Private Limited",
+    "cin": "U27698TG2006PTC141511",
+    "state": "Telangana",
+    "status": "Under Liquidation",
+    "incorporationDate": "2006-07-26",
+    "oldNames": [
+      "Everline Trading Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 6500000
+  },
+  {
+    "id": 305,
+    "name": "Quillon Chemicals Private Limited",
+    "cin": "U88284RJ2019PTC141648",
+    "state": "Rajasthan",
+    "status": "Under Liquidation",
+    "incorporationDate": "2019-04-13",
+    "oldNames": [],
+    "paidUpCapitalInr": 23300000
+  },
+  {
+    "id": 306,
+    "name": "Everline Chemicals Private Limited",
+    "cin": "U43669UP1991PTC141785",
+    "state": "Uttar Pradesh",
+    "status": "Amalgamated",
+    "incorporationDate": "1991-01-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 40600000
+  },
+  {
+    "id": 307,
+    "name": "Orchidale Infra India Private Limited",
+    "cin": "U17190UP2011PTC141922",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2011-04-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 18600000
+  },
+  {
+    "id": 308,
+    "name": "Indrayani Healthcare Private Limited",
+    "cin": "U85430KL1987PTC142059",
+    "state": "Kerala",
+    "status": "Amalgamated",
+    "incorporationDate": "1987-12-19",
+    "oldNames": [
+      "Quillon Textiles Private Limited"
+    ],
+    "paidUpCapitalInr": 3000000
+  },
+  {
+    "id": 309,
+    "name": "Bluepeak Packaging India Private Limited",
+    "cin": "U49853GJ1988PTC142196",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "1988-05-17",
+    "oldNames": [
+      "Rangoliya Steels Private Limited"
+    ],
+    "paidUpCapitalInr": 24000000
+  },
+  {
+    "id": 310,
+    "name": "Jaldhara Textiles Private Limited",
+    "cin": "U66525TN1999PTC142333",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "1999-02-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 46100000
+  },
+  {
+    "id": 311,
+    "name": "Kaveriya Logistics Private Limited",
+    "cin": "U60724RJ2023PTC142470",
+    "state": "Rajasthan",
+    "status": "Amalgamated",
+    "incorporationDate": "2023-05-23",
+    "oldNames": [
+      "Manthan Infra Private Limited"
+    ],
+    "paidUpCapitalInr": 40700000
+  },
+  {
+    "id": 312,
+    "name": "Falconry Trading Limited",
+    "cin": "U23387TN1996PLC142607",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "1996-01-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 1900000
+  },
+  {
+    "id": 313,
+    "name": "Tarangini Textiles Private Limited",
+    "cin": "U91028WB2016PTC142744",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2016-01-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 19000000
+  },
+  {
+    "id": 314,
+    "name": "Jaldhara Healthcare Private Limited",
+    "cin": "U44194RJ1995PTC142881",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1995-11-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 18000000
+  },
+  {
+    "id": 315,
+    "name": "Quillon Software Private Limited",
+    "cin": "U99803WB2021PTC143018",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2021-03-14",
+    "oldNames": [],
+    "paidUpCapitalInr": 24100000
+  },
+  {
+    "id": 316,
+    "name": "Udayan Electricals Private Limited",
+    "cin": "U33701WB2020PTC143155",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2020-09-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 24400000
+  },
+  {
+    "id": 317,
+    "name": "Quillon Packaging Private Limited",
+    "cin": "U54976MH1996PTC143292",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "1996-01-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 29100000
+  },
+  {
+    "id": 318,
+    "name": "Indrayani Agro India Private Limited",
+    "cin": "U19835RJ2017PTC143429",
+    "state": "Rajasthan",
+    "status": "Amalgamated",
+    "incorporationDate": "2017-02-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 6900000
+  },
+  {
+    "id": 319,
+    "name": "Zephyrus Foods Private Limited",
+    "cin": "U33615TN2016PTC143566",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2016-01-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 43700000
+  },
+  {
+    "id": 320,
+    "name": "Sahyadriya Foods Private Limited",
+    "cin": "U61927WB1987PTC143703",
+    "state": "West Bengal",
+    "status": "Strike Off",
+    "incorporationDate": "1987-06-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 2500000
+  },
+  {
+    "id": 321,
+    "name": "Kaveriya Chemicals Private Limited",
+    "cin": "U83575UP2009PTC143840",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2009-12-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 14500000
+  },
+  {
+    "id": 322,
+    "name": "Manthan Chemicals Private Limited",
+    "cin": "U52047DL1997PTC143977",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1997-07-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 18600000
+  },
+  {
+    "id": 323,
+    "name": "Tarangini Healthcare Private Limited",
+    "cin": "U59649WB2003PTC144114",
+    "state": "West Bengal",
+    "status": "Strike Off",
+    "incorporationDate": "2003-02-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 42900000
+  },
+  {
+    "id": 324,
+    "name": "Devgiri Trading India Private Limited",
+    "cin": "U72894GJ2012PTC144251",
+    "state": "Gujarat",
+    "status": "Strike Off",
+    "incorporationDate": "2012-09-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 21000000
+  },
+  {
+    "id": 325,
+    "name": "Tarangini Packaging Private Limited",
+    "cin": "U90728UP2015PTC144388",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2015-10-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 10700000
+  },
+  {
+    "id": 326,
+    "name": "Rangoliya Textiles Private Limited",
+    "cin": "U32625GJ1999PTC144525",
+    "state": "Gujarat",
+    "status": "Strike Off",
+    "incorporationDate": "1999-06-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 37400000
+  },
+  {
+    "id": 327,
+    "name": "Jaldhara Textiles Private Limited",
+    "cin": "U48920KL2017PTC144662",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2017-10-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 2300000
+  },
+  {
+    "id": 328,
+    "name": "Lotusfield Chemicals Private Limited",
+    "cin": "U57465KA2014PTC144799",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2014-04-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 40500000
+  },
+  {
+    "id": 329,
+    "name": "Zephyrus Steels Private Limited",
+    "cin": "U30110DL2009PTC144936",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2009-04-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 13800000
+  },
+  {
+    "id": 330,
+    "name": "Girnar Trading Limited",
+    "cin": "U96644TG2011PLC145073",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "2011-12-14",
+    "oldNames": [
+      "Indrayani Steels Limited"
+    ],
+    "paidUpCapitalInr": 800000
+  },
+  {
+    "id": 331,
+    "name": "Harbourly Electricals Private Limited",
+    "cin": "U78609RJ2019PTC145210",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2019-09-22",
+    "oldNames": [],
+    "paidUpCapitalInr": 15100000
+  },
+  {
+    "id": 332,
+    "name": "Orchidale Software Private Limited",
+    "cin": "U23343WB1989PTC145347",
+    "state": "West Bengal",
+    "status": "Under Liquidation",
+    "incorporationDate": "1989-05-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 12500000
+  },
+  {
+    "id": 333,
+    "name": "Aarohan Electricals India Private Limited",
+    "cin": "U72470TG1995PTC145484",
+    "state": "Telangana",
+    "status": "Amalgamated",
+    "incorporationDate": "1995-06-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 34100000
+  },
+  {
+    "id": 334,
+    "name": "Lotusfield Packaging India Private Limited",
+    "cin": "U46621GJ2024PTC145621",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2024-06-18",
+    "oldNames": [
+      "Jaldhara Textiles Private Limited"
+    ],
+    "paidUpCapitalInr": 21600000
+  },
+  {
+    "id": 335,
+    "name": "Quillon Steels Private Limited",
+    "cin": "U18067UP2010PTC145758",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2010-09-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 38300000
+  },
+  {
+    "id": 336,
+    "name": "Westbrooke Packaging Private Limited",
+    "cin": "U69669GJ2023PTC145895",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2023-04-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 12400000
+  },
+  {
+    "id": 337,
+    "name": "Vasundhra Logistics India Private Limited",
+    "cin": "U64897UP1993PTC146032",
+    "state": "Uttar Pradesh",
+    "status": "Strike Off",
+    "incorporationDate": "1993-02-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 7100000
+  },
+  {
+    "id": 338,
+    "name": "Orchidale Packaging Private Limited",
+    "cin": "U37637KL1990PTC146169",
+    "state": "Kerala",
+    "status": "Under Liquidation",
+    "incorporationDate": "1990-06-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 47300000
+  },
+  {
+    "id": 339,
+    "name": "Girnar Trading India Limited",
+    "cin": "U84345TG1997PLC146306",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "1997-03-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 11800000
+  },
+  {
+    "id": 340,
+    "name": "Vasundhra Infra Private Limited",
+    "cin": "U77062UP1999PTC146443",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1999-02-03",
+    "oldNames": [],
+    "paidUpCapitalInr": 24600000
+  },
+  {
+    "id": 341,
+    "name": "Rangoliya Healthcare Private Limited",
+    "cin": "U27372DL2018PTC146580",
+    "state": "Delhi",
+    "status": "Under Liquidation",
+    "incorporationDate": "2018-12-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 28600000
+  },
+  {
+    "id": 342,
+    "name": "Girnar Packaging India Private Limited",
+    "cin": "U26741RJ2019PTC146717",
+    "state": "Rajasthan",
+    "status": "Amalgamated",
+    "incorporationDate": "2019-11-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 33700000
+  },
+  {
+    "id": 343,
+    "name": "Everline Agro India Private Limited",
+    "cin": "U43122DL1989PTC146854",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1989-01-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 44200000
+  },
+  {
+    "id": 344,
+    "name": "Zephyrus Trading India Private Limited",
+    "cin": "U66355MH2003PTC146991",
+    "state": "Maharashtra",
+    "status": "Under Liquidation",
+    "incorporationDate": "2003-05-18",
+    "oldNames": [
+      "Devgiri Electricals Private Limited"
+    ],
+    "paidUpCapitalInr": 31500000
+  },
+  {
+    "id": 345,
+    "name": "Kaveriya Chemicals India Private Limited",
+    "cin": "U10886GJ2013PTC147128",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2013-01-03",
+    "oldNames": [],
+    "paidUpCapitalInr": 41100000
+  },
+  {
+    "id": 346,
+    "name": "Harbourly Logistics Private Limited",
+    "cin": "U18082TG1996PTC147265",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "1996-07-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 39800000
+  },
+  {
+    "id": 347,
+    "name": "Parvatiya Healthcare Private Limited",
+    "cin": "U62560GJ2000PTC147402",
+    "state": "Gujarat",
+    "status": "Strike Off",
+    "incorporationDate": "2000-07-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 26700000
+  },
+  {
+    "id": 348,
+    "name": "Manthan Electricals Private Limited",
+    "cin": "U64626RJ1994PTC147539",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1994-12-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 21900000
+  },
+  {
+    "id": 349,
+    "name": "Tarangini Chemicals Limited",
+    "cin": "U77309DL1993PLC147676",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1993-12-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 6800000
+  },
+  {
+    "id": 350,
+    "name": "Manthan Logistics Private Limited",
+    "cin": "U10578RJ2006PTC147813",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2006-11-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 14600000
+  },
+  {
+    "id": 351,
+    "name": "Indrayani Software Private Limited",
+    "cin": "U80127TN2004PTC147950",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2004-10-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 2500000
+  },
+  {
+    "id": 352,
+    "name": "Harbourly Chemicals Private Limited",
+    "cin": "U42962DL1987PTC148087",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1987-11-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 300000
+  },
+  {
+    "id": 353,
+    "name": "Yashodeep Steels Private Limited",
+    "cin": "U93335MH1997PTC148224",
+    "state": "Maharashtra",
+    "status": "Strike Off",
+    "incorporationDate": "1997-07-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 800000
+  },
+  {
+    "id": 354,
+    "name": "Udayan Chemicals India Limited",
+    "cin": "U35214WB2011PLC148361",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2011-08-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 36500000
+  },
+  {
+    "id": 355,
+    "name": "Nilgirica Foods Private Limited",
+    "cin": "U84331KA1987PTC148498",
+    "state": "Karnataka",
+    "status": "Strike Off",
+    "incorporationDate": "1987-09-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 40900000
+  },
+  {
+    "id": 356,
+    "name": "Falconry Logistics India Private Limited",
+    "cin": "U28442KL2011PTC148635",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2011-11-22",
+    "oldNames": [],
+    "paidUpCapitalInr": 29900000
+  },
+  {
+    "id": 357,
+    "name": "Sahyadriya Healthcare Private Limited",
+    "cin": "U77904TG2017PTC148772",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "2017-06-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 23300000
+  },
+  {
+    "id": 358,
+    "name": "Zephyrus Healthcare India Private Limited",
+    "cin": "U93119GJ2020PTC148909",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2020-08-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 11400000
+  },
+  {
+    "id": 359,
+    "name": "Parvatiya Electricals Private Limited",
+    "cin": "U99851RJ1985PTC149046",
+    "state": "Rajasthan",
+    "status": "Under Liquidation",
+    "incorporationDate": "1985-11-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 35700000
+  },
+  {
+    "id": 360,
+    "name": "Chandika Trading Private Limited",
+    "cin": "U68826DL1998PTC149183",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1998-02-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 21100000
+  },
+  {
+    "id": 361,
+    "name": "Everline Software India Private Limited",
+    "cin": "U29561TG2021PTC149320",
+    "state": "Telangana",
+    "status": "Under Liquidation",
+    "incorporationDate": "2021-01-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 40500000
+  },
+  {
+    "id": 362,
+    "name": "Sahyadriya Foods India Limited",
+    "cin": "U34473GJ1999PLC149457",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "1999-03-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 41800000
+  },
+  {
+    "id": 363,
+    "name": "Westbrooke Textiles India Private Limited",
+    "cin": "U42714GJ2022PTC149594",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2022-04-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 15200000
+  },
+  {
+    "id": 364,
+    "name": "Quillon Packaging India Private Limited",
+    "cin": "U66126DL1989PTC149731",
+    "state": "Delhi",
+    "status": "Strike Off",
+    "incorporationDate": "1989-03-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 39800000
+  },
+  {
+    "id": 365,
+    "name": "Udayan Packaging Private Limited",
+    "cin": "U60065GJ2012PTC149868",
+    "state": "Gujarat",
+    "status": "Under Liquidation",
+    "incorporationDate": "2012-02-28",
+    "oldNames": [
+      "Lotusfield Healthcare Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 30100000
+  },
+  {
+    "id": 366,
+    "name": "Everline Packaging Private Limited",
+    "cin": "U22249TG2009PTC150005",
+    "state": "Telangana",
+    "status": "Under Liquidation",
+    "incorporationDate": "2009-04-02",
+    "oldNames": [
+      "Vasundhra Agro Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 48900000
+  },
+  {
+    "id": 367,
+    "name": "Yashodeep Electricals India Private Limited",
+    "cin": "U59258KL1999PTC150142",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "1999-11-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 13800000
+  },
+  {
+    "id": 368,
+    "name": "Harbourly Agro India Limited",
+    "cin": "U58912MH2009PLC150279",
+    "state": "Maharashtra",
+    "status": "Amalgamated",
+    "incorporationDate": "2009-06-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 34500000
+  },
+  {
+    "id": 369,
+    "name": "Rangoliya Foods Limited",
+    "cin": "U30070KA2021PLC150416",
+    "state": "Karnataka",
+    "status": "Amalgamated",
+    "incorporationDate": "2021-10-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 43300000
+  },
+  {
+    "id": 370,
+    "name": "Devgiri Chemicals Private Limited",
+    "cin": "U99128UP1986PTC150553",
+    "state": "Uttar Pradesh",
+    "status": "Under Liquidation",
+    "incorporationDate": "1986-08-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 45100000
+  },
+  {
+    "id": 371,
+    "name": "Bluepeak Infra India Private Limited",
+    "cin": "U20298TN2003PTC150690",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2003-10-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 43800000
+  },
+  {
+    "id": 372,
+    "name": "Orchidale Steels India Private Limited",
+    "cin": "U15686MH2006PTC150827",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2006-07-12",
+    "oldNames": [
+      "Sahyadriya Software Private Limited"
+    ],
+    "paidUpCapitalInr": 25100000
+  },
+  {
+    "id": 373,
+    "name": "Devgiri Healthcare Private Limited",
+    "cin": "U65809MH2001PTC150964",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2001-09-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 27600000
+  },
+  {
+    "id": 374,
+    "name": "Devgiri Agro India Private Limited",
+    "cin": "U53987GJ2022PTC151101",
+    "state": "Gujarat",
+    "status": "Under Liquidation",
+    "incorporationDate": "2022-03-15",
+    "oldNames": [
+      "Nilgirica Healthcare Private Limited"
+    ],
+    "paidUpCapitalInr": 34300000
+  },
+  {
+    "id": 375,
+    "name": "Orchidale Steels Private Limited",
+    "cin": "U49057GJ2016PTC151238",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2016-03-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 33700000
+  },
+  {
+    "id": 376,
+    "name": "Everline Software India Private Limited",
+    "cin": "U51533UP2022PTC151375",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2022-09-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 18800000
+  },
+  {
+    "id": 377,
+    "name": "Vasundhra Software Limited",
+    "cin": "U94351WB2023PLC151512",
+    "state": "West Bengal",
+    "status": "Strike Off",
+    "incorporationDate": "2023-07-22",
+    "oldNames": [],
+    "paidUpCapitalInr": 23900000
+  },
+  {
+    "id": 378,
+    "name": "Everline Agro Private Limited",
+    "cin": "U55060GJ1987PTC151649",
+    "state": "Gujarat",
+    "status": "Strike Off",
+    "incorporationDate": "1987-11-18",
+    "oldNames": [
+      "Manthan Agro Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 30400000
+  },
+  {
+    "id": 379,
+    "name": "Harbourly Electricals Limited",
+    "cin": "U51316GJ2005PLC151786",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2005-12-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 29600000
+  },
+  {
+    "id": 380,
+    "name": "Parvatiya Packaging Private Limited",
+    "cin": "U24343UP2014PTC151923",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2014-08-14",
+    "oldNames": [],
+    "paidUpCapitalInr": 15100000
+  },
+  {
+    "id": 381,
+    "name": "Vasundhra Healthcare India Private Limited",
+    "cin": "U51307DL2011PTC152060",
+    "state": "Delhi",
+    "status": "Amalgamated",
+    "incorporationDate": "2011-04-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 42200000
+  },
+  {
+    "id": 382,
+    "name": "Yashodeep Foods India Private Limited",
+    "cin": "U77027GJ2009PTC152197",
+    "state": "Gujarat",
+    "status": "Amalgamated",
+    "incorporationDate": "2009-02-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 4900000
+  },
+  {
+    "id": 383,
+    "name": "Udayan Healthcare Private Limited",
+    "cin": "U77644KL2022PTC152334",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2022-12-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 12000000
+  },
+  {
+    "id": 384,
+    "name": "Yashodeep Foods India Private Limited",
+    "cin": "U86370TN2015PTC152471",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2015-08-07",
+    "oldNames": [
+      "Aarohan Foods Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 6000000
+  },
+  {
+    "id": 385,
+    "name": "Vasundhra Electricals Private Limited",
+    "cin": "U70824RJ1986PTC152608",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1986-05-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 26700000
+  },
+  {
+    "id": 386,
+    "name": "Yashodeep Agro Limited",
+    "cin": "U54185TN2012PLC152745",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2012-10-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 500000
+  },
+  {
+    "id": 387,
+    "name": "Tarangini Packaging Private Limited",
+    "cin": "U40377MH1996PTC152882",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "1996-12-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 18000000
+  },
+  {
+    "id": 388,
+    "name": "Quillon Trading Private Limited",
+    "cin": "U72647TN2003PTC153019",
+    "state": "Tamil Nadu",
+    "status": "Under Liquidation",
+    "incorporationDate": "2003-01-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 11300000
+  },
+  {
+    "id": 389,
+    "name": "Orchidale Steels Private Limited",
+    "cin": "U75793GJ2012PTC153156",
+    "state": "Gujarat",
+    "status": "Amalgamated",
+    "incorporationDate": "2012-06-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 41300000
+  },
+  {
+    "id": 390,
+    "name": "Kaveriya Electricals Private Limited",
+    "cin": "U63232DL2013PTC153293",
+    "state": "Delhi",
+    "status": "Under Liquidation",
+    "incorporationDate": "2013-09-19",
+    "oldNames": [
+      "Orchidale Logistics Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 7400000
+  },
+  {
+    "id": 391,
+    "name": "Jaldhara Electricals Limited",
+    "cin": "U45725KA2023PLC153430",
+    "state": "Karnataka",
+    "status": "Strike Off",
+    "incorporationDate": "2023-11-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 18000000
+  },
+  {
+    "id": 392,
+    "name": "Orchidale Software Private Limited",
+    "cin": "U29080UP1998PTC153567",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1998-09-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 13100000
+  },
+  {
+    "id": 393,
+    "name": "Parvatiya Software Private Limited",
+    "cin": "U71110UP1997PTC153704",
+    "state": "Uttar Pradesh",
+    "status": "Under Liquidation",
+    "incorporationDate": "1997-02-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 33000000
+  },
+  {
+    "id": 394,
+    "name": "Udayan Healthcare Private Limited",
+    "cin": "U31713TG2013PTC153841",
+    "state": "Telangana",
+    "status": "Amalgamated",
+    "incorporationDate": "2013-12-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 5900000
+  },
+  {
+    "id": 395,
+    "name": "Harbourly Textiles India Limited",
+    "cin": "U90331WB2002PLC153978",
+    "state": "West Bengal",
+    "status": "Amalgamated",
+    "incorporationDate": "2002-02-14",
+    "oldNames": [],
+    "paidUpCapitalInr": 11600000
+  },
+  {
+    "id": 396,
+    "name": "Nilgirica Textiles Limited",
+    "cin": "U21877DL1996PLC154115",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1996-08-17",
+    "oldNames": [
+      "Harbourly Infra Limited"
+    ],
+    "paidUpCapitalInr": 11000000
+  },
+  {
+    "id": 397,
+    "name": "Tarangini Steels Private Limited",
+    "cin": "U17782DL2020PTC154252",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2020-02-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 12000000
+  },
+  {
+    "id": 398,
+    "name": "Sahyadriya Textiles Private Limited",
+    "cin": "U48161TG1999PTC154389",
+    "state": "Telangana",
+    "status": "Strike Off",
+    "incorporationDate": "1999-11-02",
+    "oldNames": [
+      "Zephyrus Textiles Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 28100000
+  },
+  {
+    "id": 399,
+    "name": "Zephyrus Electricals Private Limited",
+    "cin": "U52013DL2011PTC154526",
+    "state": "Delhi",
+    "status": "Strike Off",
+    "incorporationDate": "2011-07-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 15000000
+  },
+  {
+    "id": 400,
+    "name": "Westbrooke Steels Private Limited",
+    "cin": "U49399DL2014PTC154663",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2014-02-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 44800000
+  },
+  {
+    "id": 401,
+    "name": "Everline Steels Private Limited",
+    "cin": "U75622MH2000PTC154800",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2000-12-05",
+    "oldNames": [
+      "Vasundhra Software Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 27700000
+  },
+  {
+    "id": 402,
+    "name": "Tarangini Textiles India Private Limited",
+    "cin": "U89024DL1997PTC154937",
+    "state": "Delhi",
+    "status": "Strike Off",
+    "incorporationDate": "1997-02-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 34700000
+  },
+  {
+    "id": 403,
+    "name": "Falconry Steels Limited",
+    "cin": "U22375DL1995PLC155074",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1995-09-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 8400000
+  },
+  {
+    "id": 404,
+    "name": "Manthan Textiles Private Limited",
+    "cin": "U48178TN2017PTC155211",
+    "state": "Tamil Nadu",
+    "status": "Amalgamated",
+    "incorporationDate": "2017-11-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 40200000
+  },
+  {
+    "id": 405,
+    "name": "Kaveriya Trading Private Limited",
+    "cin": "U36548UP1993PTC155348",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1993-05-02",
+    "oldNames": [
+      "Rangoliya Steels Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 48000000
+  },
+  {
+    "id": 406,
+    "name": "Vasundhra Chemicals Private Limited",
+    "cin": "U83597KA1990PTC155485",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "1990-01-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 12100000
+  },
+  {
+    "id": 407,
+    "name": "Indrayani Foods Private Limited",
+    "cin": "U89020GJ2020PTC155622",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2020-03-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 17400000
+  },
+  {
+    "id": 408,
+    "name": "Rangoliya Trading Private Limited",
+    "cin": "U78359TG1985PTC155759",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "1985-01-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 33600000
+  },
+  {
+    "id": 409,
+    "name": "Tarangini Steels India Private Limited",
+    "cin": "U76004KA2023PTC155896",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2023-05-12",
+    "oldNames": [],
+    "paidUpCapitalInr": 19300000
+  },
+  {
+    "id": 410,
+    "name": "Sahyadriya Textiles India Private Limited",
+    "cin": "U68176GJ1988PTC156033",
+    "state": "Gujarat",
+    "status": "Amalgamated",
+    "incorporationDate": "1988-03-13",
+    "oldNames": [],
+    "paidUpCapitalInr": 34100000
+  },
+  {
+    "id": 411,
+    "name": "Bluepeak Logistics India Private Limited",
+    "cin": "U92318TN2014PTC156170",
+    "state": "Tamil Nadu",
+    "status": "Amalgamated",
+    "incorporationDate": "2014-03-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 11300000
+  },
+  {
+    "id": 412,
+    "name": "Kaveriya Software Private Limited",
+    "cin": "U92650GJ2013PTC156307",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2013-12-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 8900000
+  },
+  {
+    "id": 413,
+    "name": "Tarangini Agro Private Limited",
+    "cin": "U43087GJ2000PTC156444",
+    "state": "Gujarat",
+    "status": "Amalgamated",
+    "incorporationDate": "2000-03-12",
+    "oldNames": [
+      "Manthan Foods Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 24800000
+  },
+  {
+    "id": 414,
+    "name": "Aarohan Logistics India Private Limited",
+    "cin": "U96968TN1999PTC156581",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "1999-06-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 4700000
+  },
+  {
+    "id": 415,
+    "name": "Everline Textiles India Private Limited",
+    "cin": "U61171KL2018PTC156718",
+    "state": "Kerala",
+    "status": "Amalgamated",
+    "incorporationDate": "2018-04-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 13800000
+  },
+  {
+    "id": 416,
+    "name": "Orchidale Electricals (India) Private Limited",
+    "cin": "U21285UP1992PTC156855",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1992-09-14",
+    "oldNames": [],
+    "paidUpCapitalInr": 4900000
+  },
+  {
+    "id": 417,
+    "name": "Jaldhara Agro Private Limited",
+    "cin": "U53916TG1986PTC156992",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "1986-01-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 700000
+  },
+  {
+    "id": 418,
+    "name": "Manthan Logistics Private Limited",
+    "cin": "U98736TG2000PTC157129",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "2000-12-05",
+    "oldNames": [
+      "Harbourly Trading Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 32800000
+  },
+  {
+    "id": 419,
+    "name": "Lotusfield Agro Private Limited",
+    "cin": "U15726GJ2024PTC157266",
+    "state": "Gujarat",
+    "status": "Under Liquidation",
+    "incorporationDate": "2024-11-08",
+    "oldNames": [
+      "Rangoliya Steels Private Limited"
+    ],
+    "paidUpCapitalInr": 14100000
+  },
+  {
+    "id": 420,
+    "name": "Udayan Logistics Private Limited",
+    "cin": "U40932UP2011PTC157403",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2011-02-13",
+    "oldNames": [],
+    "paidUpCapitalInr": 12300000
+  },
+  {
+    "id": 421,
+    "name": "Girnar Steels Private Limited",
+    "cin": "U59928MH2024PTC157540",
+    "state": "Maharashtra",
+    "status": "Amalgamated",
+    "incorporationDate": "2024-01-22",
+    "oldNames": [],
+    "paidUpCapitalInr": 5600000
+  },
+  {
+    "id": 422,
+    "name": "Bluepeak Software Private Limited",
+    "cin": "U67635DL2004PTC157677",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2004-10-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 45900000
+  },
+  {
+    "id": 423,
+    "name": "Yashodeep Healthcare Private Limited",
+    "cin": "U71724WB2016PTC157814",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2016-01-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 16500000
+  },
+  {
+    "id": 424,
+    "name": "Devgiri Infra Private Limited",
+    "cin": "U32719MH1985PTC157951",
+    "state": "Maharashtra",
+    "status": "Under Liquidation",
+    "incorporationDate": "1985-04-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 400000
+  },
+  {
+    "id": 425,
+    "name": "Chandika Electricals Private Limited",
+    "cin": "U48506KL2005PTC158088",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2005-09-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 46500000
+  },
+  {
+    "id": 426,
+    "name": "Jaldhara Healthcare Private Limited",
+    "cin": "U93293UP1990PTC158225",
+    "state": "Uttar Pradesh",
+    "status": "Strike Off",
+    "incorporationDate": "1990-10-17",
+    "oldNames": [
+      "Yashodeep Logistics Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 32000000
+  },
+  {
+    "id": 427,
+    "name": "Tarangini Logistics India Private Limited",
+    "cin": "U57492WB1988PTC158362",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "1988-02-25",
+    "oldNames": [
+      "Zephyrus Logistics Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 20200000
+  },
+  {
+    "id": 428,
+    "name": "Quillon Agro India Private Limited",
+    "cin": "U63545DL2023PTC158499",
+    "state": "Delhi",
+    "status": "Under Liquidation",
+    "incorporationDate": "2023-01-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 36000000
+  },
+  {
+    "id": 429,
+    "name": "Nilgirica Packaging Private Limited",
+    "cin": "U94639MH2013PTC158636",
+    "state": "Maharashtra",
+    "status": "Amalgamated",
+    "incorporationDate": "2013-12-13",
+    "oldNames": [],
+    "paidUpCapitalInr": 35800000
+  },
+  {
+    "id": 430,
+    "name": "Parvatiya Steels Private Limited",
+    "cin": "U64651DL1994PTC158773",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1994-07-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 37500000
+  },
+  {
+    "id": 431,
+    "name": "Yashodeep Software India Private Limited",
+    "cin": "U51928TN2003PTC158910",
+    "state": "Tamil Nadu",
+    "status": "Amalgamated",
+    "incorporationDate": "2003-01-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 5400000
+  },
+  {
+    "id": 432,
+    "name": "Harbourly Steels India Private Limited",
+    "cin": "U92036DL1992PTC159047",
+    "state": "Delhi",
+    "status": "Amalgamated",
+    "incorporationDate": "1992-11-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 32700000
+  },
+  {
+    "id": 433,
+    "name": "Westbrooke Healthcare Private Limited",
+    "cin": "U84481UP1999PTC159184",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1999-02-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 22400000
+  },
+  {
+    "id": 434,
+    "name": "Falconry Trading Private Limited",
+    "cin": "U68226KL1999PTC159321",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "1999-09-13",
+    "oldNames": [],
+    "paidUpCapitalInr": 8600000
+  },
+  {
+    "id": 435,
+    "name": "Chandika Healthcare Private Limited",
+    "cin": "U17280KA2007PTC159458",
+    "state": "Karnataka",
+    "status": "Strike Off",
+    "incorporationDate": "2007-03-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 21800000
+  },
+  {
+    "id": 436,
+    "name": "Chandika Electricals India Private Limited",
+    "cin": "U59980TN1990PTC159595",
+    "state": "Tamil Nadu",
+    "status": "Amalgamated",
+    "incorporationDate": "1990-01-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 42100000
+  },
+  {
+    "id": 437,
+    "name": "Zephyrus Steels Private Limited",
+    "cin": "U67848KL2024PTC159732",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2024-09-14",
+    "oldNames": [],
+    "paidUpCapitalInr": 40100000
+  },
+  {
+    "id": 438,
+    "name": "Yashodeep Healthcare India Private Limited",
+    "cin": "U53389TG2014PTC159869",
+    "state": "Telangana",
+    "status": "Strike Off",
+    "incorporationDate": "2014-08-06",
+    "oldNames": [
+      "Lotusfield Software Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 6500000
+  },
+  {
+    "id": 439,
+    "name": "Zephyrus Chemicals India Private Limited",
+    "cin": "U91787TN1987PTC160006",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "1987-11-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 46300000
+  },
+  {
+    "id": 440,
+    "name": "Chandika Software Private Limited",
+    "cin": "U99653UP1997PTC160143",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1997-06-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 18800000
+  },
+  {
+    "id": 441,
+    "name": "Bluepeak Foods Private Limited",
+    "cin": "U15732RJ1988PTC160280",
+    "state": "Rajasthan",
+    "status": "Under Liquidation",
+    "incorporationDate": "1988-02-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 22300000
+  },
+  {
+    "id": 442,
+    "name": "Indrayani Chemicals Private Limited",
+    "cin": "U56674RJ1991PTC160417",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1991-04-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 11100000
+  },
+  {
+    "id": 443,
+    "name": "Udayan Agro (India) Limited",
+    "cin": "U71287TN1999PLC160554",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "1999-08-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 28900000
+  },
+  {
+    "id": 444,
+    "name": "Yashodeep Foods Private Limited",
+    "cin": "U42544RJ2007PTC160691",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2007-12-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 45000000
+  },
+  {
+    "id": 445,
+    "name": "Westbrooke Chemicals Private Limited",
+    "cin": "U16054DL2019PTC160828",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2019-11-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 22600000
+  },
+  {
+    "id": 446,
+    "name": "Quillon Logistics Private Limited",
+    "cin": "U42591UP2003PTC160965",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2003-03-24",
+    "oldNames": [
+      "Falconry Electricals Private Limited"
+    ],
+    "paidUpCapitalInr": 34700000
+  },
+  {
+    "id": 447,
+    "name": "Aarohan Infra (India) Private Limited",
+    "cin": "U81513WB1996PTC161102",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "1996-03-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 25500000
+  },
+  {
+    "id": 448,
+    "name": "Kaveriya Electricals Private Limited",
+    "cin": "U96193UP2022PTC161239",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2022-09-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 400000
+  },
+  {
+    "id": 449,
+    "name": "Yashodeep Textiles Private Limited",
+    "cin": "U86644WB2004PTC161376",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2004-11-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 32900000
+  },
+  {
+    "id": 450,
+    "name": "Quillon Steels Private Limited",
+    "cin": "U45197TN1989PTC161513",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "1989-04-11",
+    "oldNames": [
+      "Harbourly Agro Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 11000000
+  },
+  {
+    "id": 451,
+    "name": "Kaveriya Trading Private Limited",
+    "cin": "U66002MH2011PTC161650",
+    "state": "Maharashtra",
+    "status": "Under Liquidation",
+    "incorporationDate": "2011-08-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 36500000
+  },
+  {
+    "id": 452,
+    "name": "Harbourly Foods Private Limited",
+    "cin": "U26229MH2020PTC161787",
+    "state": "Maharashtra",
+    "status": "Amalgamated",
+    "incorporationDate": "2020-09-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 19800000
+  },
+  {
+    "id": 453,
+    "name": "Falconry Packaging Private Limited",
+    "cin": "U52871TN2019PTC161924",
+    "state": "Tamil Nadu",
+    "status": "Under Liquidation",
+    "incorporationDate": "2019-12-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 46000000
+  },
+  {
+    "id": 454,
+    "name": "Vasundhra Textiles Private Limited",
+    "cin": "U98873UP2015PTC162061",
+    "state": "Uttar Pradesh",
+    "status": "Strike Off",
+    "incorporationDate": "2015-05-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 2600000
+  },
+  {
+    "id": 455,
+    "name": "Girnar Steels Private Limited",
+    "cin": "U33749TN1987PTC162198",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "1987-12-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 7700000
+  },
+  {
+    "id": 456,
+    "name": "Rangoliya Textiles Private Limited",
+    "cin": "U96730KL2011PTC162335",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2011-10-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 15700000
+  },
+  {
+    "id": 457,
+    "name": "Quillon Chemicals Private Limited",
+    "cin": "U13260RJ2016PTC162472",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2016-07-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 33100000
+  },
+  {
+    "id": 458,
+    "name": "Chandika Steels Private Limited",
+    "cin": "U41337KA2002PTC162609",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2002-08-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 31400000
+  },
+  {
+    "id": 459,
+    "name": "Westbrooke Software Private Limited",
+    "cin": "U94127WB2014PTC162746",
+    "state": "West Bengal",
+    "status": "Strike Off",
+    "incorporationDate": "2014-04-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 8100000
+  },
+  {
+    "id": 460,
+    "name": "Harbourly Logistics Private Limited",
+    "cin": "U72119DL2022PTC162883",
+    "state": "Delhi",
+    "status": "Strike Off",
+    "incorporationDate": "2022-09-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 43200000
+  },
+  {
+    "id": 461,
+    "name": "Zephyrus Software Private Limited",
+    "cin": "U69134MH2015PTC163020",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2015-06-04",
+    "oldNames": [
+      "Udayan Software Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 31900000
+  },
+  {
+    "id": 462,
+    "name": "Manthan Chemicals Private Limited",
+    "cin": "U16289UP1994PTC163157",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1994-07-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 46600000
+  },
+  {
+    "id": 463,
+    "name": "Kaveriya Steels Private Limited",
+    "cin": "U47388UP2007PTC163294",
+    "state": "Uttar Pradesh",
+    "status": "Amalgamated",
+    "incorporationDate": "2007-10-13",
+    "oldNames": [
+      "Harbourly Packaging Private Limited"
+    ],
+    "paidUpCapitalInr": 5900000
+  },
+  {
+    "id": 464,
+    "name": "Lotusfield Chemicals (India) Limited",
+    "cin": "U79601GJ1996PLC163431",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "1996-09-08",
+    "oldNames": [
+      "Devgiri Chemicals Limited"
+    ],
+    "paidUpCapitalInr": 47100000
+  },
+  {
+    "id": 465,
+    "name": "Yashodeep Software India Private Limited",
+    "cin": "U64535TN2022PTC163568",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2022-03-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 41500000
+  },
+  {
+    "id": 466,
+    "name": "Girnar Trading Private Limited",
+    "cin": "U28700RJ2014PTC163705",
+    "state": "Rajasthan",
+    "status": "Strike Off",
+    "incorporationDate": "2014-06-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 8800000
+  },
+  {
+    "id": 467,
+    "name": "Indrayani Foods Private Limited",
+    "cin": "U77207UP1990PTC163842",
+    "state": "Uttar Pradesh",
+    "status": "Amalgamated",
+    "incorporationDate": "1990-07-20",
+    "oldNames": [
+      "Quillon Foods Private Limited"
+    ],
+    "paidUpCapitalInr": 26200000
+  },
+  {
+    "id": 468,
+    "name": "Westbrooke Foods (India) Private Limited",
+    "cin": "U70390KA1988PTC163979",
+    "state": "Karnataka",
+    "status": "Amalgamated",
+    "incorporationDate": "1988-01-09",
+    "oldNames": [
+      "Quillon Agro Private Limited"
+    ],
+    "paidUpCapitalInr": 16200000
+  },
+  {
+    "id": 469,
+    "name": "Orchidale Textiles India Private Limited",
+    "cin": "U36960RJ1996PTC164116",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1996-04-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 26700000
+  },
+  {
+    "id": 470,
+    "name": "Indrayani Agro India Private Limited",
+    "cin": "U70674RJ1993PTC164253",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1993-01-22",
+    "oldNames": [],
+    "paidUpCapitalInr": 48900000
+  },
+  {
+    "id": 471,
+    "name": "Kaveriya Packaging India Private Limited",
+    "cin": "U97756TG1995PTC164390",
+    "state": "Telangana",
+    "status": "Strike Off",
+    "incorporationDate": "1995-12-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 44400000
+  },
+  {
+    "id": 472,
+    "name": "Vasundhra Infra Private Limited",
+    "cin": "U54583KL1989PTC164527",
+    "state": "Kerala",
+    "status": "Strike Off",
+    "incorporationDate": "1989-02-12",
+    "oldNames": [],
+    "paidUpCapitalInr": 26500000
+  },
+  {
+    "id": 473,
+    "name": "Orchidale Chemicals India Private Limited",
+    "cin": "U74393MH2013PTC164664",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2013-04-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 21800000
+  },
+  {
+    "id": 474,
+    "name": "Parvatiya Electricals India Limited",
+    "cin": "U31544KL1991PLC164801",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "1991-07-14",
+    "oldNames": [],
+    "paidUpCapitalInr": 5000000
+  },
+  {
+    "id": 475,
+    "name": "Falconry Agro India Private Limited",
+    "cin": "U87565DL2019PTC164938",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2019-02-04",
+    "oldNames": [
+      "Nilgirica Logistics Private Limited"
+    ],
+    "paidUpCapitalInr": 3600000
+  },
+  {
+    "id": 476,
+    "name": "Udayan Agro India Limited",
+    "cin": "U46920DL2013PLC165075",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2013-04-14",
+    "oldNames": [],
+    "paidUpCapitalInr": 7700000
+  },
+  {
+    "id": 477,
+    "name": "Indrayani Textiles (India) Private Limited",
+    "cin": "U88166TG2004PTC165212",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "2004-02-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 37800000
+  },
+  {
+    "id": 478,
+    "name": "Udayan Steels Private Limited",
+    "cin": "U97283DL1995PTC165349",
+    "state": "Delhi",
+    "status": "Strike Off",
+    "incorporationDate": "1995-01-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 1900000
+  },
+  {
+    "id": 479,
+    "name": "Manthan Foods India Private Limited",
+    "cin": "U68654KA1998PTC165486",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "1998-08-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 17200000
+  },
+  {
+    "id": 480,
+    "name": "Indrayani Packaging India Private Limited",
+    "cin": "U80723TN2002PTC165623",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2002-01-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 40800000
+  },
+  {
+    "id": 481,
+    "name": "Kaveriya Trading Private Limited",
+    "cin": "U80190KA2024PTC165760",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2024-10-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 36700000
+  },
+  {
+    "id": 482,
+    "name": "Vasundhra Chemicals Private Limited",
+    "cin": "U84360KL2007PTC165897",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2007-08-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 31600000
+  },
+  {
+    "id": 483,
+    "name": "Quillon Infra Private Limited",
+    "cin": "U64138RJ2006PTC166034",
+    "state": "Rajasthan",
+    "status": "Strike Off",
+    "incorporationDate": "2006-05-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 42800000
+  },
+  {
+    "id": 484,
+    "name": "Lotusfield Steels Limited",
+    "cin": "U81194KL2021PLC166171",
+    "state": "Kerala",
+    "status": "Amalgamated",
+    "incorporationDate": "2021-08-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 46400000
+  },
+  {
+    "id": 485,
+    "name": "Vasundhra Textiles India Private Limited",
+    "cin": "U19068TN2023PTC166308",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2023-03-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 5500000
+  },
+  {
+    "id": 486,
+    "name": "Aarohan Electricals India Limited",
+    "cin": "U49302KL1994PLC166445",
+    "state": "Kerala",
+    "status": "Amalgamated",
+    "incorporationDate": "1994-08-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 35600000
+  },
+  {
+    "id": 487,
+    "name": "Orchidale Chemicals Private Limited",
+    "cin": "U39453GJ1997PTC166582",
+    "state": "Gujarat",
+    "status": "Strike Off",
+    "incorporationDate": "1997-01-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 19000000
+  },
+  {
+    "id": 488,
+    "name": "Falconry Infra India Limited",
+    "cin": "U61553KL1999PLC166719",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "1999-04-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 9500000
+  },
+  {
+    "id": 489,
+    "name": "Lotusfield Agro Private Limited",
+    "cin": "U98433RJ2019PTC166856",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2019-05-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 2400000
+  },
+  {
+    "id": 490,
+    "name": "Aarohan Steels Private Limited",
+    "cin": "U17988DL1997PTC166993",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1997-04-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 49200000
+  },
+  {
+    "id": 491,
+    "name": "Yashodeep Healthcare India Private Limited",
+    "cin": "U53191MH2017PTC167130",
+    "state": "Maharashtra",
+    "status": "Amalgamated",
+    "incorporationDate": "2017-11-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 36100000
+  },
+  {
+    "id": 492,
+    "name": "Falconry Trading India Private Limited",
+    "cin": "U93577TG2008PTC167267",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "2008-12-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 34600000
+  },
+  {
+    "id": 493,
+    "name": "Rangoliya Chemicals Private Limited",
+    "cin": "U31132MH1999PTC167404",
+    "state": "Maharashtra",
+    "status": "Amalgamated",
+    "incorporationDate": "1999-03-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 26300000
+  },
+  {
+    "id": 494,
+    "name": "Indrayani Electricals Private Limited",
+    "cin": "U89670UP1998PTC167541",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1998-04-22",
+    "oldNames": [
+      "Vasundhra Packaging Private Limited"
+    ],
+    "paidUpCapitalInr": 16000000
+  },
+  {
+    "id": 495,
+    "name": "Zephyrus Textiles Private Limited",
+    "cin": "U83648DL2019PTC167678",
+    "state": "Delhi",
+    "status": "Strike Off",
+    "incorporationDate": "2019-01-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 43400000
+  },
+  {
+    "id": 496,
+    "name": "Udayan Chemicals India Private Limited",
+    "cin": "U25735TG2009PTC167815",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "2009-02-28",
+    "oldNames": [
+      "Orchidale Trading Private Limited"
+    ],
+    "paidUpCapitalInr": 45000000
+  },
+  {
+    "id": 497,
+    "name": "Yashodeep Healthcare (India) Private Limited",
+    "cin": "U12678GJ2013PTC167952",
+    "state": "Gujarat",
+    "status": "Amalgamated",
+    "incorporationDate": "2013-04-22",
+    "oldNames": [],
+    "paidUpCapitalInr": 42200000
+  },
+  {
+    "id": 498,
+    "name": "Bluepeak Foods Private Limited",
+    "cin": "U32942KA1989PTC168089",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "1989-02-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 12100000
+  },
+  {
+    "id": 499,
+    "name": "Yashodeep Steels India Private Limited",
+    "cin": "U26974MH2011PTC168226",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2011-09-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 13500000
+  },
+  {
+    "id": 500,
+    "name": "Devgiri Infra India Private Limited",
+    "cin": "U49388TG1992PTC168363",
+    "state": "Telangana",
+    "status": "Strike Off",
+    "incorporationDate": "1992-08-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 18200000
+  },
+  {
+    "id": 501,
+    "name": "Aarohan Foods Private Limited",
+    "cin": "U30439MH2002PTC168500",
+    "state": "Maharashtra",
+    "status": "Under Liquidation",
+    "incorporationDate": "2002-05-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 22500000
+  },
+  {
+    "id": 502,
+    "name": "Parvatiya Foods Limited",
+    "cin": "U82483KL1990PLC168637",
+    "state": "Kerala",
+    "status": "Under Liquidation",
+    "incorporationDate": "1990-03-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 21700000
+  },
+  {
+    "id": 503,
+    "name": "Girnar Textiles Private Limited",
+    "cin": "U83978KL2015PTC168774",
+    "state": "Kerala",
+    "status": "Strike Off",
+    "incorporationDate": "2015-02-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 26700000
+  },
+  {
+    "id": 504,
+    "name": "Yashodeep Chemicals Private Limited",
+    "cin": "U32547RJ2023PTC168911",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2023-09-26",
+    "oldNames": [
+      "Sahyadriya Infra Private Limited"
+    ],
+    "paidUpCapitalInr": 1600000
+  },
+  {
+    "id": 505,
+    "name": "Udayan Textiles India Private Limited",
+    "cin": "U52197KA2009PTC169048",
+    "state": "Karnataka",
+    "status": "Amalgamated",
+    "incorporationDate": "2009-03-17",
+    "oldNames": [
+      "Indrayani Foods Private Limited"
+    ],
+    "paidUpCapitalInr": 45700000
+  },
+  {
+    "id": 506,
+    "name": "Jaldhara Textiles Private Limited",
+    "cin": "U33735DL1986PTC169185",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1986-01-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 35900000
+  },
+  {
+    "id": 507,
+    "name": "Udayan Packaging Private Limited",
+    "cin": "U88539RJ1998PTC169322",
+    "state": "Rajasthan",
+    "status": "Under Liquidation",
+    "incorporationDate": "1998-06-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 30900000
+  },
+  {
+    "id": 508,
+    "name": "Parvatiya Healthcare India Limited",
+    "cin": "U75574TN2011PLC169459",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2011-05-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 5900000
+  },
+  {
+    "id": 509,
+    "name": "Indrayani Chemicals Private Limited",
+    "cin": "U28295RJ2014PTC169596",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2014-12-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 31100000
+  },
+  {
+    "id": 510,
+    "name": "Vasundhra Healthcare Private Limited",
+    "cin": "U80635KL2019PTC169733",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2019-10-05",
+    "oldNames": [
+      "Harbourly Electricals Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 36300000
+  },
+  {
+    "id": 511,
+    "name": "Jaldhara Steels Private Limited",
+    "cin": "U17563RJ1992PTC169870",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1992-12-19",
+    "oldNames": [],
+    "paidUpCapitalInr": 19800000
+  },
+  {
+    "id": 512,
+    "name": "Westbrooke Packaging India Private Limited",
+    "cin": "U47042GJ2023PTC170007",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2023-11-06",
+    "oldNames": [],
+    "paidUpCapitalInr": 17100000
+  },
+  {
+    "id": 513,
+    "name": "Indrayani Infra India Limited",
+    "cin": "U71702UP2017PLC170144",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2017-07-26",
+    "oldNames": [
+      "Jaldhara Healthcare Limited"
+    ],
+    "paidUpCapitalInr": 16500000
+  },
+  {
+    "id": 514,
+    "name": "Udayan Software Private Limited",
+    "cin": "U56766TG2018PTC170281",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "2018-07-23",
+    "oldNames": [],
+    "paidUpCapitalInr": 19900000
+  },
+  {
+    "id": 515,
+    "name": "Falconry Packaging India Private Limited",
+    "cin": "U13791DL2006PTC170418",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2006-01-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 13600000
+  },
+  {
+    "id": 516,
+    "name": "Orchidale Packaging India Private Limited",
+    "cin": "U39604KA2014PTC170555",
+    "state": "Karnataka",
+    "status": "Under Liquidation",
+    "incorporationDate": "2014-03-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 8200000
+  },
+  {
+    "id": 517,
+    "name": "Falconry Logistics India Private Limited",
+    "cin": "U54574UP2006PTC170692",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2006-05-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 4400000
+  },
+  {
+    "id": 518,
+    "name": "Yashodeep Agro Private Limited",
+    "cin": "U49764DL2015PTC170829",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2015-12-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 2400000
+  },
+  {
+    "id": 519,
+    "name": "Devgiri Electricals Private Limited",
+    "cin": "U24572WB2003PTC170966",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2003-09-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 31900000
+  },
+  {
+    "id": 520,
+    "name": "Parvatiya Agro India Private Limited",
+    "cin": "U36578TG1987PTC171103",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "1987-07-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 30400000
+  },
+  {
+    "id": 521,
+    "name": "Chandika Logistics Limited",
+    "cin": "U74859KA2005PLC171240",
+    "state": "Karnataka",
+    "status": "Amalgamated",
+    "incorporationDate": "2005-03-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 7500000
+  },
+  {
+    "id": 522,
+    "name": "Girnar Textiles Private Limited",
+    "cin": "U46570DL2021PTC171377",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2021-06-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 45800000
+  },
+  {
+    "id": 523,
+    "name": "Westbrooke Chemicals Private Limited",
+    "cin": "U59879KL2008PTC171514",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2008-05-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 8800000
+  },
+  {
+    "id": 524,
+    "name": "Chandika Logistics Limited",
+    "cin": "U55625WB2012PLC171651",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "2012-07-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 33500000
+  },
+  {
+    "id": 525,
+    "name": "Girnar Healthcare Private Limited",
+    "cin": "U53158WB1994PTC171788",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "1994-06-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 48200000
+  },
+  {
+    "id": 526,
+    "name": "Orchidale Foods Limited",
+    "cin": "U13682UP2005PLC171925",
+    "state": "Uttar Pradesh",
+    "status": "Strike Off",
+    "incorporationDate": "2005-11-14",
+    "oldNames": [],
+    "paidUpCapitalInr": 35200000
+  },
+  {
+    "id": 527,
+    "name": "Chandika Trading Limited",
+    "cin": "U52419TN2023PLC172062",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2023-05-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 29100000
+  },
+  {
+    "id": 528,
+    "name": "Vasundhra Steels Private Limited",
+    "cin": "U44070UP2023PTC172199",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2023-11-07",
+    "oldNames": [
+      "Manthan Electricals Private Limited"
+    ],
+    "paidUpCapitalInr": 12300000
+  },
+  {
+    "id": 529,
+    "name": "Lotusfield Foods Private Limited",
+    "cin": "U41312GJ2012PTC172336",
+    "state": "Gujarat",
+    "status": "Under Liquidation",
+    "incorporationDate": "2012-05-21",
+    "oldNames": [
+      "Udayan Electricals Private Limited"
+    ],
+    "paidUpCapitalInr": 10700000
+  },
+  {
+    "id": 530,
+    "name": "Vasundhra Healthcare India Private Limited",
+    "cin": "U43824KA2019PTC172473",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2019-04-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 25400000
+  },
+  {
+    "id": 531,
+    "name": "Everline Electricals Private Limited",
+    "cin": "U41206RJ2018PTC172610",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2018-03-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 18800000
+  },
+  {
+    "id": 532,
+    "name": "Westbrooke Steels India Private Limited",
+    "cin": "U79927TG2015PTC172747",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "2015-09-15",
+    "oldNames": [],
+    "paidUpCapitalInr": 43200000
+  },
+  {
+    "id": 533,
+    "name": "Nilgirica Steels Limited",
+    "cin": "U47416MH2018PLC172884",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2018-02-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 11100000
+  },
+  {
+    "id": 534,
+    "name": "Harbourly Textiles Private Limited",
+    "cin": "U39765UP1992PTC173021",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1992-03-02",
+    "oldNames": [],
+    "paidUpCapitalInr": 36100000
+  },
+  {
+    "id": 535,
+    "name": "Sahyadriya Electricals Private Limited",
+    "cin": "U33914MH2021PTC173158",
+    "state": "Maharashtra",
+    "status": "Strike Off",
+    "incorporationDate": "2021-08-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 46800000
+  },
+  {
+    "id": 536,
+    "name": "Quillon Steels India Private Limited",
+    "cin": "U59870MH2010PTC173295",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2010-03-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 1900000
+  },
+  {
+    "id": 537,
+    "name": "Rangoliya Textiles Private Limited",
+    "cin": "U81496TG1999PTC173432",
+    "state": "Telangana",
+    "status": "Active",
+    "incorporationDate": "1999-09-03",
+    "oldNames": [],
+    "paidUpCapitalInr": 37500000
+  },
+  {
+    "id": 538,
+    "name": "Udayan Steels Limited",
+    "cin": "U22731TN2017PLC173569",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2017-11-16",
+    "oldNames": [
+      "Falconry Software Limited"
+    ],
+    "paidUpCapitalInr": 14400000
+  },
+  {
+    "id": 539,
+    "name": "Bluepeak Infra Private Limited",
+    "cin": "U86225WB2009PTC173706",
+    "state": "West Bengal",
+    "status": "Amalgamated",
+    "incorporationDate": "2009-10-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 6300000
+  },
+  {
+    "id": 540,
+    "name": "Orchidale Healthcare India Private Limited",
+    "cin": "U33383KA2020PTC173843",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2020-10-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 16400000
+  },
+  {
+    "id": 541,
+    "name": "Tarangini Electricals India Private Limited",
+    "cin": "U17177GJ1985PTC173980",
+    "state": "Gujarat",
+    "status": "Amalgamated",
+    "incorporationDate": "1985-04-01",
+    "oldNames": [
+      "Girnar Foods Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 9500000
+  },
+  {
+    "id": 542,
+    "name": "Devgiri Chemicals Private Limited",
+    "cin": "U82121TN2018PTC174117",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2018-01-25",
+    "oldNames": [],
+    "paidUpCapitalInr": 35100000
+  },
+  {
+    "id": 543,
+    "name": "Parvatiya Chemicals Private Limited",
+    "cin": "U81729KA1991PTC174254",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "1991-01-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 42400000
+  },
+  {
+    "id": 544,
+    "name": "Udayan Foods Private Limited",
+    "cin": "U60232MH1985PTC174391",
+    "state": "Maharashtra",
+    "status": "Under Liquidation",
+    "incorporationDate": "1985-06-20",
+    "oldNames": [],
+    "paidUpCapitalInr": 28300000
+  },
+  {
+    "id": 545,
+    "name": "Rangoliya Agro India Private Limited",
+    "cin": "U73067MH2021PTC174528",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2021-11-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 9900000
+  },
+  {
+    "id": 546,
+    "name": "Everline Agro Private Limited",
+    "cin": "U97818GJ1987PTC174665",
+    "state": "Gujarat",
+    "status": "Under Liquidation",
+    "incorporationDate": "1987-05-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 29500000
+  },
+  {
+    "id": 547,
+    "name": "Sahyadriya Agro Limited",
+    "cin": "U67253KL2000PLC174802",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2000-07-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 11000000
+  },
+  {
+    "id": 548,
+    "name": "Kaveriya Infra Private Limited",
+    "cin": "U35034KL2015PTC174939",
+    "state": "Kerala",
+    "status": "Under Liquidation",
+    "incorporationDate": "2015-02-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 49900000
+  },
+  {
+    "id": 549,
+    "name": "Udayan Agro Private Limited",
+    "cin": "U80484KL2003PTC175076",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2003-06-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 3300000
+  },
+  {
+    "id": 550,
+    "name": "Everline Textiles (India) Private Limited",
+    "cin": "U60933GJ1991PTC175213",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "1991-04-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 15500000
+  },
+  {
+    "id": 551,
+    "name": "Sahyadriya Steels Private Limited",
+    "cin": "U15537DL2021PTC175350",
+    "state": "Delhi",
+    "status": "Under Liquidation",
+    "incorporationDate": "2021-03-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 38000000
+  },
+  {
+    "id": 552,
+    "name": "Indrayani Textiles (India) Limited",
+    "cin": "U95914UP2005PLC175487",
+    "state": "Uttar Pradesh",
+    "status": "Amalgamated",
+    "incorporationDate": "2005-01-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 15400000
+  },
+  {
+    "id": 553,
+    "name": "Lotusfield Steels Limited",
+    "cin": "U81184RJ1997PLC175624",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1997-05-14",
+    "oldNames": [],
+    "paidUpCapitalInr": 49900000
+  },
+  {
+    "id": 554,
+    "name": "Manthan Logistics India Private Limited",
+    "cin": "U42931RJ2008PTC175761",
+    "state": "Rajasthan",
+    "status": "Amalgamated",
+    "incorporationDate": "2008-06-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 11800000
+  },
+  {
+    "id": 555,
+    "name": "Orchidale Healthcare India Private Limited",
+    "cin": "U76073DL2005PTC175898",
+    "state": "Delhi",
+    "status": "Strike Off",
+    "incorporationDate": "2005-12-17",
+    "oldNames": [
+      "Westbrooke Chemicals Private Limited"
+    ],
+    "paidUpCapitalInr": 1400000
+  },
+  {
+    "id": 556,
+    "name": "Kaveriya Steels Private Limited",
+    "cin": "U73928TG1996PTC176035",
+    "state": "Telangana",
+    "status": "Amalgamated",
+    "incorporationDate": "1996-08-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 49300000
+  },
+  {
+    "id": 557,
+    "name": "Girnar Logistics India Private Limited",
+    "cin": "U20168UP2022PTC176172",
+    "state": "Uttar Pradesh",
+    "status": "Strike Off",
+    "incorporationDate": "2022-12-05",
+    "oldNames": [
+      "Westbrooke Trading Private Limited"
+    ],
+    "paidUpCapitalInr": 6600000
+  },
+  {
+    "id": 558,
+    "name": "Everline Logistics Private Limited",
+    "cin": "U11167MH2022PTC176309",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2022-10-17",
+    "oldNames": [],
+    "paidUpCapitalInr": 1700000
+  },
+  {
+    "id": 559,
+    "name": "Harbourly Chemicals India Private Limited",
+    "cin": "U62416MH2003PTC176446",
+    "state": "Maharashtra",
+    "status": "Active",
+    "incorporationDate": "2003-04-08",
+    "oldNames": [],
+    "paidUpCapitalInr": 3500000
+  },
+  {
+    "id": 560,
+    "name": "Yashodeep Chemicals Private Limited",
+    "cin": "U79363DL2021PTC176583",
+    "state": "Delhi",
+    "status": "Under Liquidation",
+    "incorporationDate": "2021-12-12",
+    "oldNames": [],
+    "paidUpCapitalInr": 23800000
+  },
+  {
+    "id": 561,
+    "name": "Chandika Textiles India Private Limited",
+    "cin": "U70567UP2022PTC176720",
+    "state": "Uttar Pradesh",
+    "status": "Amalgamated",
+    "incorporationDate": "2022-05-01",
+    "oldNames": [],
+    "paidUpCapitalInr": 41100000
+  },
+  {
+    "id": 562,
+    "name": "Vasundhra Packaging India Private Limited",
+    "cin": "U86806TN2019PTC176857",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2019-10-15",
+    "oldNames": [
+      "Everline Agro Private Limited"
+    ],
+    "paidUpCapitalInr": 13800000
+  },
+  {
+    "id": 563,
+    "name": "Indrayani Chemicals Private Limited",
+    "cin": "U92391RJ2004PTC176994",
+    "state": "Rajasthan",
+    "status": "Amalgamated",
+    "incorporationDate": "2004-08-10",
+    "oldNames": [
+      "Lotusfield Steels Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 22200000
+  },
+  {
+    "id": 564,
+    "name": "Parvatiya Trading (India) Private Limited",
+    "cin": "U89253WB2024PTC177131",
+    "state": "West Bengal",
+    "status": "Strike Off",
+    "incorporationDate": "2024-09-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 7800000
+  },
+  {
+    "id": 565,
+    "name": "Manthan Agro India Private Limited",
+    "cin": "U34593KL2000PTC177268",
+    "state": "Kerala",
+    "status": "Strike Off",
+    "incorporationDate": "2000-02-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 600000
+  },
+  {
+    "id": 566,
+    "name": "Orchidale Logistics India Limited",
+    "cin": "U45900GJ1986PLC177405",
+    "state": "Gujarat",
+    "status": "Under Liquidation",
+    "incorporationDate": "1986-10-05",
+    "oldNames": [
+      "Parvatiya Textiles Limited"
+    ],
+    "paidUpCapitalInr": 39700000
+  },
+  {
+    "id": 567,
+    "name": "Indrayani Infra India Private Limited",
+    "cin": "U60298KA1989PTC177542",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "1989-07-26",
+    "oldNames": [],
+    "paidUpCapitalInr": 29300000
+  },
+  {
+    "id": 568,
+    "name": "Chandika Trading Private Limited",
+    "cin": "U59802GJ1987PTC177679",
+    "state": "Gujarat",
+    "status": "Under Liquidation",
+    "incorporationDate": "1987-07-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 30800000
+  },
+  {
+    "id": 569,
+    "name": "Sahyadriya Steels India Limited",
+    "cin": "U55246UP2014PLC177816",
+    "state": "Uttar Pradesh",
+    "status": "Strike Off",
+    "incorporationDate": "2014-02-12",
+    "oldNames": [],
+    "paidUpCapitalInr": 40200000
+  },
+  {
+    "id": 570,
+    "name": "Jaldhara Software Limited",
+    "cin": "U45284KA1992PLC177953",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "1992-08-17",
+    "oldNames": [
+      "Parvatiya Foods Limited"
+    ],
+    "paidUpCapitalInr": 14200000
+  },
+  {
+    "id": 571,
+    "name": "Bluepeak Trading India Private Limited",
+    "cin": "U82471KL2017PTC178090",
+    "state": "Kerala",
+    "status": "Under Liquidation",
+    "incorporationDate": "2017-03-27",
+    "oldNames": [],
+    "paidUpCapitalInr": 45400000
+  },
+  {
+    "id": 572,
+    "name": "Rangoliya Chemicals Private Limited",
+    "cin": "U28050GJ2000PTC178227",
+    "state": "Gujarat",
+    "status": "Under Liquidation",
+    "incorporationDate": "2000-06-03",
+    "oldNames": [
+      "Indrayani Healthcare Private Limited"
+    ],
+    "paidUpCapitalInr": 45200000
+  },
+  {
+    "id": 573,
+    "name": "Devgiri Healthcare Private Limited",
+    "cin": "U49503GJ2005PTC178364",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2005-09-07",
+    "oldNames": [
+      "Parvatiya Foods Private Limited"
+    ],
+    "paidUpCapitalInr": 11600000
+  },
+  {
+    "id": 574,
+    "name": "Zephyrus Electricals India Limited",
+    "cin": "U28743DL2016PLC178501",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "2016-03-12",
+    "oldNames": [],
+    "paidUpCapitalInr": 6600000
+  },
+  {
+    "id": 575,
+    "name": "Parvatiya Packaging India Private Limited",
+    "cin": "U96869UP1985PTC178638",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1985-05-25",
+    "oldNames": [
+      "Aarohan Foods Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 5400000
+  },
+  {
+    "id": 576,
+    "name": "Sahyadriya Foods Private Limited",
+    "cin": "U72407GJ2001PTC178775",
+    "state": "Gujarat",
+    "status": "Under Liquidation",
+    "incorporationDate": "2001-01-09",
+    "oldNames": [],
+    "paidUpCapitalInr": 33700000
+  },
+  {
+    "id": 577,
+    "name": "Bluepeak Steels Private Limited",
+    "cin": "U83181KL2017PTC178912",
+    "state": "Kerala",
+    "status": "Active",
+    "incorporationDate": "2017-06-13",
+    "oldNames": [],
+    "paidUpCapitalInr": 25700000
+  },
+  {
+    "id": 578,
+    "name": "Everline Chemicals (India) Private Limited",
+    "cin": "U75758GJ2022PTC179049",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "2022-07-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 19500000
+  },
+  {
+    "id": 579,
+    "name": "Udayan Steels India Private Limited",
+    "cin": "U80286UP1986PTC179186",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "1986-01-28",
+    "oldNames": [
+      "Rangoliya Logistics Private Limited"
+    ],
+    "paidUpCapitalInr": 8400000
+  },
+  {
+    "id": 580,
+    "name": "Quillon Steels Private Limited",
+    "cin": "U10262TG1989PTC179323",
+    "state": "Telangana",
+    "status": "Under Liquidation",
+    "incorporationDate": "1989-12-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 15500000
+  },
+  {
+    "id": 581,
+    "name": "Orchidale Steels (India) Private Limited",
+    "cin": "U54312TN2010PTC179460",
+    "state": "Tamil Nadu",
+    "status": "Active",
+    "incorporationDate": "2010-06-07",
+    "oldNames": [],
+    "paidUpCapitalInr": 19200000
+  },
+  {
+    "id": 582,
+    "name": "Bluepeak Agro Limited",
+    "cin": "U75012KL1992PLC179597",
+    "state": "Kerala",
+    "status": "Amalgamated",
+    "incorporationDate": "1992-11-28",
+    "oldNames": [],
+    "paidUpCapitalInr": 36500000
+  },
+  {
+    "id": 583,
+    "name": "Sahyadriya Infra India Private Limited",
+    "cin": "U81469RJ2021PTC179734",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2021-03-18",
+    "oldNames": [],
+    "paidUpCapitalInr": 16000000
+  },
+  {
+    "id": 584,
+    "name": "Nilgirica Packaging Private Limited",
+    "cin": "U56181UP1985PTC179871",
+    "state": "Uttar Pradesh",
+    "status": "Amalgamated",
+    "incorporationDate": "1985-07-25",
+    "oldNames": [
+      "Manthan Healthcare Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 48600000
+  },
+  {
+    "id": 585,
+    "name": "Vasundhra Steels India Private Limited",
+    "cin": "U91585RJ2016PTC180008",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "2016-01-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 2600000
+  },
+  {
+    "id": 586,
+    "name": "Harbourly Foods Private Limited",
+    "cin": "U56425UP2021PTC180145",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2021-12-12",
+    "oldNames": [],
+    "paidUpCapitalInr": 17000000
+  },
+  {
+    "id": 587,
+    "name": "Tarangini Chemicals Private Limited",
+    "cin": "U35068KA2008PTC180282",
+    "state": "Karnataka",
+    "status": "Under Liquidation",
+    "incorporationDate": "2008-08-10",
+    "oldNames": [],
+    "paidUpCapitalInr": 31600000
+  },
+  {
+    "id": 588,
+    "name": "Yashodeep Agro Private Limited",
+    "cin": "U88446RJ1997PTC180419",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1997-07-24",
+    "oldNames": [],
+    "paidUpCapitalInr": 16600000
+  },
+  {
+    "id": 589,
+    "name": "Yashodeep Foods Limited",
+    "cin": "U24342WB1990PLC180556",
+    "state": "West Bengal",
+    "status": "Under Liquidation",
+    "incorporationDate": "1990-07-03",
+    "oldNames": [
+      "Harbourly Electricals Limited"
+    ],
+    "paidUpCapitalInr": 1300000
+  },
+  {
+    "id": 590,
+    "name": "Rangoliya Textiles Private Limited",
+    "cin": "U94166RJ1997PTC180693",
+    "state": "Rajasthan",
+    "status": "Active",
+    "incorporationDate": "1997-07-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 24900000
+  },
+  {
+    "id": 591,
+    "name": "Vasundhra Agro Private Limited",
+    "cin": "U40733RJ1986PTC180830",
+    "state": "Rajasthan",
+    "status": "Strike Off",
+    "incorporationDate": "1986-05-16",
+    "oldNames": [],
+    "paidUpCapitalInr": 24900000
+  },
+  {
+    "id": 592,
+    "name": "Nilgirica Steels India Private Limited",
+    "cin": "U17006TN2015PTC180967",
+    "state": "Tamil Nadu",
+    "status": "Strike Off",
+    "incorporationDate": "2015-06-27",
+    "oldNames": [
+      "Bluepeak Chemicals Pvt Ltd"
+    ],
+    "paidUpCapitalInr": 47800000
+  },
+  {
+    "id": 593,
+    "name": "Manthan Infra Limited",
+    "cin": "U38567GJ1992PLC181104",
+    "state": "Gujarat",
+    "status": "Active",
+    "incorporationDate": "1992-04-13",
+    "oldNames": [],
+    "paidUpCapitalInr": 17500000
+  },
+  {
+    "id": 594,
+    "name": "Westbrooke Steels Private Limited",
+    "cin": "U62592UP1985PTC181241",
+    "state": "Uttar Pradesh",
+    "status": "Amalgamated",
+    "incorporationDate": "1985-12-21",
+    "oldNames": [],
+    "paidUpCapitalInr": 15200000
+  },
+  {
+    "id": 595,
+    "name": "Westbrooke Infra India Private Limited",
+    "cin": "U25671UP2001PTC181378",
+    "state": "Uttar Pradesh",
+    "status": "Active",
+    "incorporationDate": "2001-02-23",
+    "oldNames": [
+      "Rangoliya Infra Private Limited"
+    ],
+    "paidUpCapitalInr": 4400000
+  },
+  {
+    "id": 596,
+    "name": "Chandika Textiles Private Limited",
+    "cin": "U64234WB1998PTC181515",
+    "state": "West Bengal",
+    "status": "Active",
+    "incorporationDate": "1998-01-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 4200000
+  },
+  {
+    "id": 597,
+    "name": "Chandika Textiles Private Limited",
+    "cin": "U48131KA2018PTC181652",
+    "state": "Karnataka",
+    "status": "Active",
+    "incorporationDate": "2018-11-04",
+    "oldNames": [],
+    "paidUpCapitalInr": 45300000
+  },
+  {
+    "id": 598,
+    "name": "Falconry Software India Private Limited",
+    "cin": "U28346DL1997PTC181789",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1997-03-11",
+    "oldNames": [],
+    "paidUpCapitalInr": 12100000
+  },
+  {
+    "id": 599,
+    "name": "Devgiri Healthcare India Limited",
+    "cin": "U72868GJ2008PLC181926",
+    "state": "Gujarat",
+    "status": "Amalgamated",
+    "incorporationDate": "2008-03-25",
+    "oldNames": [
+      "Yashodeep Infra Limited"
+    ],
+    "paidUpCapitalInr": 9000000
+  },
+  {
+    "id": 600,
+    "name": "Falconry Software Private Limited",
+    "cin": "U33535DL1998PTC182063",
+    "state": "Delhi",
+    "status": "Active",
+    "incorporationDate": "1998-02-05",
+    "oldNames": [],
+    "paidUpCapitalInr": 35900000
+  }
+]
