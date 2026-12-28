@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Search Indian company records by name, previous name or CIN." />
+  <title>Company Search | FileSure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement"><span class="announcement-dot"></span> Company records, made easier to find</div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="FileSure home">
+      <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 4.5h12l6 6V27H7z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M19 4.5v6h6M11 16h10M11 20.5h7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="m18.5 24 2 2 4-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span>filesure<span class="brand-period">.</span></span>
+    </a>
+    <nav><a class="nav-active" href="#search">Company search</a><a href="#about">About</a></nav>
+    <div class="header-note"><span class="secure-icon">✓</span> Search company records</div>
+  </header>
+
+  <main>
+    <section class="hero" id="search">
+      <div class="hero-kicker"><span></span> INDIAN COMPANY DIRECTORY</div>
+      <h1 class="hero-headline"><span class="headline-line">The right company.</span><br><span class="headline-accent">Without the guesswork.</span></h1>
+      <p class="hero-copy">Search company names, previous names or CINs. Even if you don't spell it perfectly, we'll help you find the right record.</p>
+
+      <div class="search-panel">
+        <label class="search-label" for="searchInput">What company are you looking for?</label>
+        <div class="search-row">
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <input id="searchInput" type="text" autocomplete="off" placeholder="Try a company name, old name or CIN…" maxlength="160" />
+            <button id="clearSearch" class="clear-search" type="button" aria-label="Clear search" hidden>×</button>
+          </div>
+          <button id="searchButton" class="search-button" type="button">Search <span>→</span></button>
+        </div>
+        <div class="search-hints"><span>Popular searches</span><button class="hint-chip" data-query="Chandika Textiles">Chandika Textiles</button><button class="hint-chip" data-query="Everline Foods Pvt Ltd">Previous name</button><button class="hint-chip" data-query="U63241UP2023PTC100000">Example CIN</button></div>
+      </div>
+      <div class="trust-row"><span>⌕</span> Search across company names, former names and registration numbers</div>
+    </section>
+
+    <section class="workspace" aria-label="Company search results">
+      <div class="results-heading">
+        <div><div class="eyebrow">DIRECTORY</div><h2>Explore companies</h2><p id="resultSummary">Browse the company directory or start a search.</p></div>
+        <button id="downloadButton" class="download-button" type="button"><span>↓</span> Download CSV</button>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-title"><span class="filter-icon">☷</span> Refine results</div>
+        <label class="filter-control"><span>STATE</span><select id="stateFilter"><option value="">All states</option></select></label>
+        <label class="filter-control"><span>COMPANY STATUS</span><select id="statusFilter"><option value="">All statuses</option></select></label>
+        <button id="resetFilters" class="reset-button" type="button">Reset filters</button>
+      </div>
+
+      <div class="table-topline"><div><strong id="resultCount">600</strong> <span>companies in this view</span></div><div class="sort-note">Best matches first <span>·</span> 10 per page</div></div>
+      <div id="results" class="results-list" aria-live="polite"></div>
+      <div id="pagination" class="pagination"></div>
+      <div id="emptyState" class="empty-state" hidden>
+        <div class="empty-illustration">⌕</div>
+        <h3>No matching companies found</h3>
+        <p>Try checking the spelling, using fewer words, or searching with the CIN or a previous company name.</p>
+        <button id="emptyReset" class="secondary-button" type="button">Clear search and filters</button>
+      </div>
+      <p class="data-note"><span>ⓘ</span> Assignment dataset: 600 records supplied for this exercise. Company information has not been independently verified against MCA.</p>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="aboutTitle">
+      <div class="about-eyebrow">ABOUT THIS EXPERIENCE</div>
+      <div class="about-layout">
+        <div class="about-intro">
+          <span class="about-mark">F<span>.</span></span>
+          <h2 id="aboutTitle">About FileSure</h2>
+          <p class="about-lead">A clearer way to find the company record you are looking for.</p>
+        </div>
+        <div class="about-details">
+          <p>This project presents a FileSure company-search experience designed to make company information easier to discover. Search by a company's current name, a previous name or its Corporate Identification Number (CIN), then narrow the results by state and company status.</p>
+          <div class="about-feature-grid">
+            <div class="about-feature"><span>01</span><strong>Find records faster</strong><p>Live search and typo-tolerant matching help surface relevant company names.</p></div>
+            <div class="about-feature"><span>02</span><strong>See useful details</strong><p>Compare CIN, former names, registered state, incorporation date and status.</p></div>
+            <div class="about-feature"><span>03</span><strong>Take your data with you</strong><p>Filter the directory and export the matching records as a CSV file.</p></div>
+          </div>
+          <p class="about-disclaimer">Dataset note: this assignment demonstration uses 600 fictional company records supplied for the exercise. It is not an official government registry and the records have not been independently verified against MCA.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark small">F</span><span>filesure<span class="brand-period">.</span></span></a><span>Company search · Assignment dataset (600 records)</span><span>Made for clarity.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
