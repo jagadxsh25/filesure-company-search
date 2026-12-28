@@ -2,6 +2,10 @@
 
 A responsive static website for searching the 600 company records included in `data/companies.json`.
 
+**Live website:** https://jagadxsh25.github.io/filesure-company-search/
+
+**GitHub repository:** https://github.com/jagadxsh25/filesure-company-search
+
 ## Features
 - Search current company name, previous company names, and CIN.
 - Approximate matching to help with common spelling mistakes.
